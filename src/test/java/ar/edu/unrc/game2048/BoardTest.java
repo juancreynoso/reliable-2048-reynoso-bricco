@@ -603,6 +603,27 @@ public class BoardTest {
         assertRejected("[16,0,0,0,0,0,0,,0,0,256,8,8,P0,4,64]");
     }
 
+    // The next four were missing: found by measuring the coverage of the manual tests
+    @Test
+    public void fromStringRejectsNull() {
+        assertRejected(null);
+    }
+
+    @Test
+    public void fromStringRejectsAMissingClosingBracket() {
+        assertRejected("[0,0,0,0,4,2,0,0,0,0,0,0,2,2,2,2");
+    }
+
+    @Test
+    public void fromStringRejectsValuesThatAreNotPowersOfTwo() {
+        assertRejected("[96,0,0,0,4,2,0,0,0,0,0,0,2,2,2,2]");
+    }
+
+    @Test
+    public void fromStringRejectsTilesAboveTheInitialLimit() {
+        assertRejected("[262144,0,0,0,4,2,0,0,0,0,0,0,2,2,2,2]");   // 2^18 > MAX_INITIAL_TILE
+    }
+
     private void assertRejected(String board) {
         try {
             Board.fromString(board);
@@ -703,6 +724,22 @@ public class BoardTest {
             }
         }
         assertEquals("a move adds exactly one new tile", 1, newTiles);
+    }
+
+    // Found missing by mutation testing: no test checked that 90% of the new tiles are 2.
+    // 1000 boards with fixed seeds give 2000 new tiles (deterministic).
+    @Test
+    public void aboutOneNewTileInTenIsA4() {
+        int fours = 0;
+        for (long seed = 0; seed < 1000; seed++) {
+            Board board = new Board(4, seed);
+            for (int i = 0; i < 16; i++) {
+                if (board.getCell(i / 4, i % 4).getValue() == 4) {
+                    fours++;
+                }
+            }
+        }
+        assertTrue("4s among 2000 new tiles: " + fours, fours > 100 && fours < 300);   // about 200 (10%)
     }
 
     @Test
