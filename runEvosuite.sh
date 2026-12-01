@@ -2,10 +2,15 @@
 # Regenerates the EvoSuite tests of Cell and Board (Cell_ESTest, Board_ESTest).
 #   -seed + a budget in statements (not seconds) : the same search on every run
 #   assertion_strategy=ALL : keep every assertion (the default filter is not deterministic)
-#   client_on_thread       : the default client process uses RMI, which failed here at random
+#   client_on_thread + java.rmi.server.hostname=127.0.0.1 : EvoSuite's master and client
+#                            talk over RMI, which sometimes failed to connect; this keeps the
+#                            client in the same JVM and the connection on localhost
 #   check_contracts        : EvoSuite also reports broken contracts (an AssertionError from
 #                            `assert repOk()`, undeclared exceptions, NullPointerException,
 #                            equals/hashCode); each one becomes a failing *_Failed_ESTest
+#   no_runtime_dependency + replace_calls=false : plain JUnit tests, without EvoSuite's runner
+#                            and mocks. Board is deterministic (seeded Random), so the mocks are
+#                            not needed, and PIT and Daikon can run the tests like any other.
 # EvoSuite 1.0.6 only runs on JDK 8.
 set -e
 JAVA="${JAVA_8_HOME:-$(/usr/libexec/java_home -v 1.8)}/bin/java"
@@ -14,9 +19,10 @@ JAVA="${JAVA_8_HOME:-$(/usr/libexec/java_home -v 1.8)}/bin/java"
 ./mvn8 -q clean compile
 
 for class in Cell Board; do
-    "$JAVA" -jar evosuite-1.0.6.jar -class "ar.edu.unrc.game2048.$class" -projectCP target/classes \
+    "$JAVA" -Djava.rmi.server.hostname=127.0.0.1 -jar evosuite-1.0.6.jar -class "ar.edu.unrc.game2048.$class" -projectCP target/classes \
         -seed 42 -Dstopping_condition=MaxStatements -Dsearch_budget=30000 -Dglobal_timeout=1200 \
         -Dassertion_strategy=ALL -Dclient_on_thread=true -Dcheck_contracts=true \
+        -Dno_runtime_dependency=true -Dreplace_calls=false \
         -Dtest_dir=src/test/java
 done
 
