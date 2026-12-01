@@ -8,24 +8,15 @@
 #
 # daikon.jar needs Java 11+ on the PATH; the project itself is built with JDK 8.
 set -e
-[ -f lib/daikon.jar ] || { echo "Download daikon.jar from https://plse.cs.washington.edu/daikon/download/ into lib/" >&2; exit 1; }
+export DAIKON_JAR=lib/daikon.jar; [ -f "$DAIKON_JAR" ] || DAIKON_JAR=daikon.jar   # lib/ or the repo root
+[ -f "$DAIKON_JAR" ] || { echo "Download daikon.jar from https://plse.cs.washington.edu/daikon/download/ into lib/" >&2; exit 1; }
 GAMES="${1:-1000}"
 OUT=daikon-traces/all          # traces are regenerated, not kept in git
 PATTERN="ar.edu.unrc.game2048.Board|ar.edu.unrc.game2048.Cell"
 
 ./mvn8 -q clean test-compile
 ./mvn8 -q dependency:build-classpath -Dmdep.outputFile=target/cp.txt > /dev/null
-DEPS="$(cat target/cp.txt)"
-
-# EvoSuite's runner only works on Java 8 and Chicory needs Java 11+, so we trace a
-# plain-JUnit copy of the EvoSuite tests (without @RunWith and the scaffolding).
-mkdir -p target/evosuite-plain
-for c in Cell Board; do
-    sed -E '/^@RunWith/d; s/ extends [A-Za-z]+_ESTest_scaffolding//; /import org\.(evosuite\.runtime\.EvoRunner|junit\.runner\.RunWith)/d' \
-        "src/test/java/ar/edu/unrc/game2048/${c}_ESTest.java" > "target/evosuite-plain/${c}_ESTest.java"
-done
-javac -nowarn -cp "target/classes:$DEPS" -d target/evosuite-plain target/evosuite-plain/*.java
-CP="lib/daikon.jar:target/classes:target/evosuite-plain:target/test-classes:$DEPS"
+CP="$DAIKON_JAR:target/classes:target/test-classes:$(cat target/cp.txt)"
 
 rm -rf "$OUT" && mkdir -p "$OUT"
 trace() {   # trace <name> <test classes...>  (big boards: record every call until 100, then a sample)
@@ -41,6 +32,6 @@ trace EvoSuite ar.edu.unrc.game2048.Cell_ESTest ar.edu.unrc.game2048.Board_ESTes
 python3 generateFuzzTraces.py "$GAMES" "$OUT/fuzzer" > "$OUT/fuzzer.log"
 echo "Fuzzer: $(grep -c OK "$OUT/fuzzer.log")/$GAMES games OK"
 
-java -Xmx6g -cp lib/daikon.jar daikon.Daikon -o "$OUT/all.inv.gz" \
+java -Xmx6g -cp "$DAIKON_JAR" daikon.Daikon -o "$OUT/all.inv.gz" \
      "$OUT"/*.dtrace.gz "$OUT"/fuzzer/*.dtrace.gz > daikon-output-all.txt
 echo "Invariants written to daikon-output-all.txt"

@@ -338,82 +338,103 @@ without a regression test. We added `CellTest.constructorRejectsNonPowerOfTwo`
 can reach them.
 
 
-# Final state (re-measured on 2026-12-01, commit `2dffae8`)
+# Final state (re-measured on 2026-12-01)
 
 The sections above are a record of each phase at the time it was written. This
 section measures the final code again: it replaces the figures of the earlier
-phases that changed (test counts, `Board` coverage, EvoSuite suite sizes).
+phases that changed (test counts, `Board` coverage, EvoSuite suite sizes, mutation).
 
 ```bash
 ./mvn8 clean test jacoco:report        # all suites
 ./mvn8 clean test jacoco:report -Dtest='BoardTest,CellTest,MainCLITest'      # manual only
 ./mvn8 clean test jacoco:report -Dtest='randoopTests.cell.RegressionTest0,randoopTests.cell.RegressionTest1,randoopTests.board.RegressionTest0,randoopTests.board.RegressionTest1'
-./mvn8 clean test jacoco:report -Dtest='*ESTest'                              # EvoSuite, with separateClassLoader = false
-./mvn8 pitest:mutationCoverage -DtargetTests=<classes of each technique>
+./mvn8 clean test jacoco:report -Dtest='*ESTest'                              # EvoSuite
+./mvn8 pitest:mutationCoverage -DtargetTests=<classes of each technique>      # with -ea (pom.xml)
 ```
 
 ## Tests
 
 | Suite | Tests |
 |---|---:|
-| Manual (`BoardTest` 81, `CellTest` 30, `MainCLITest` 3) | 114 |
+| Manual (`BoardTest` 86, `CellTest` 30, `MainCLITest` 3) | 119 |
 | Randoop (`Cell` 538, `Board` 541) | 1079 |
-| EvoSuite (`Cell_ESTest` 24, `Board_ESTest` 67) | 91 |
-| **Total** | **1284** |
+| EvoSuite (`Cell_ESTest` 23, `Board_ESTest` 56) | 79 |
+| **Total** | **1277** |
 
-`./mvn8 clean test`: 1284 tests, 0 failures, 0 errors, 0 skipped. Randoop and
-EvoSuite are generated with a fixed seed (`runRandoop.sh`, `runEvosuite.sh`), and
-the Randoop suite of `Board` is part of the build again.
+`./mvn8 clean test`: 1277 tests, 0 failures, 0 errors, 0 skipped, the same on
+repeated runs. Randoop and EvoSuite are generated with a fixed seed
+(`runRandoop.sh`, `runEvosuite.sh`), and the Randoop suite of `Board` is part of
+the build again.
+
+**EvoSuite tests are plain JUnit now.** They are generated with
+`-Dno_runtime_dependency=true -Dreplace_calls=false`: no `EvoRunner`, no
+scaffolding, no mocks. The mocks were needed while `Board` used `Math.random()`;
+with the seeded `Random` the code is deterministic and the tests do not need them.
+This is also what lets PIT measure them: EvoSuite's runner changes `Cell` and
+`Board` (it adds interfaces to mock them), and PIT cannot redefine a class whose
+interfaces changed, so every mutant ended in `RUN_ERROR`.
 
 ## JaCoCo, each technique on its own
 
 `MainCLI` is excluded from JaCoCo and PITest (`pom.xml`), as in Phase 2: it is the
-entry point of the console and the assignments do not ask for tests of it. The
-`MainCLITest` we have (3 tests) only protects the bugs the fuzzer found there.
-EvoSuite was measured with `separateClassLoader = false` (see 1.3).
+entry point of the console. The `MainCLITest` we have (3 tests) protects the bugs
+the fuzzer found there.
 
 | Class | Technique | Instruction | Branch | Line | Method |
 |---|---|:---:|:---:|:---:|:---:|
 | Cell  | Manual   | 98% (183/186)  | 92% (35/38)   | 96% (24/25)   | 100% (10/10) |
 | Cell  | Randoop  | 93% (173/186)  | 92% (35/38)   | 92% (23/25)   | 90% (9/10)   |
-| Cell  | EvoSuite | 97% (181/186)  | 87% (33/38)   | 96% (24/25)   | 100% (10/10) |
-| Board | Manual   | 95% (1152/1213) | 86% (148/172) | 96% (185/193) | 100% (31/31) |
+| Cell  | EvoSuite | 97% (181/186)  | 89% (34/38)   | 96% (24/25)   | 100% (10/10) |
+| Cell  | All together | 98% (183/186) | 92% (35/38) | 96% (24/25)   | 100% (10/10) |
+| Board | Manual   | 95% (1153/1213) | 89% (153/172) | 96% (185/193) | 100% (31/31) |
 | Board | Randoop  | 75% (911/1213)  | 67% (115/172) | 81% (156/193) | 94% (29/31)  |
-| Board | EvoSuite | 84% (1021/1213) | 76% (130/172) | 87% (168/193) | 97% (30/31)  |
-| Board | All together | 95% (1154/1213) | 88% (151/172) | 96% (186/193) | 100% (31/31) |
-| Cell  | All together | 98% (183/186)  | 92% (35/38)   | 96% (24/25)   | 100% (10/10) |
+| Board | EvoSuite | 84% (1023/1213) | 76% (130/172) | 87% (168/193) | 97% (30/31)  |
+| Board | All together | 95% (1155/1213) | 91% (156/172) | 96% (186/193) | 100% (31/31) |
 
-`Board.Position` and `Board.Direction` reach 100% with all the suites together.
+**What is still not covered, even with all the suites together, is unreachable:**
+the `return false` branches of `repOk()` and the failing side of each
+`assert repOk()`. No `Board` or `Cell` can be invalid, so no test can get there:
+it is defensive code.
 
-What changed against the Phase 3.3 / 1.4 tables: `Board` has more code (1213
-instructions, against 1156), and the hand-written suite went from 99% to 95% of
-instructions on `Board` (branches from 90% to 86%). The conclusion is the same:
-the hand-written suite covers more than the generators on `Board`; on `Cell`,
-EvoSuite is close to it.
+**Coverage found four missing manual tests.** Before them, `fromString` had
+branches that no hand-written test reached: `null`, a board without the closing
+`]`, a value that is not a power of two (96), and a power of two above the limit
+with six digits (262144; the existing overflow test used 2^30, which the format
+check rejects first). The four tests were added; manual branch coverage of `Board`
+went from 86% to 89%.
 
 ## PITest, each technique on its own
 
-Mutation score = mutants detected / all mutants (PIT counts killed, timed out
-and memory error as detected). `Board` has 192 mutants and `Cell` 39 now (175
-and 35 in the Assignment 3 measurement, because the classes grew).
+Mutation score = mutants detected / all mutants (killed, timed out and memory
+error count as detected). `Board` has 192 mutants and `Cell` 39. PIT runs with
+`-ea` (configured in `pom.xml`), as `mvn test` does, so the `assert repOk()`
+inside `Board` can also kill mutants.
 
 | Class | Manual | Randoop | EvoSuite |
 |---|:---:|:---:|:---:|
-| Board | 92% (177/192) | 54% (104/192) | not measured |
-| Cell  | 95% (37/39)   | 72% (28/39)   | not measured |
-| **Total** | **93% (214/231)** | **57% (132/231)** | not measured |
+| Board | 93% (178/192) | 65% (124/192) | 72% (139/192) |
+| Cell  | 95% (37/39)   | 92% (36/39)   | 92% (36/39)   |
+| **Total** | **93% (215/231)** | **69% (160/231)** | **76% (175/231)** |
 
-- **EvoSuite was not measured:** every mutant ended in `RUN_ERROR`, which means PIT
-  could not run the EvoSuite tests in this setup, so no score came out. The figure of
-  the Assignment 3 report (Board 85%, Cell 69%) is the last one we have.
-- **Manual:** 12 of the 17 mutants that are not detected are in `repOk()` (`Board` 10,
-  `Cell` 2), 4 in `Board.addRandomTile()` and 1 in `Board.collapseLine()`. Most of the
-  `repOk()` ones are `replaced boolean return with true` and `NO_COVERAGE`: no hand-written
-  test calls `repOk()` and expects `false`; it is only checked through the
-  `assert repOk()` inside `Board`. It is the same blind spot as in Assignment 3.
-- **Randoop:** the low `Board` score comes from 73 mutants with `NO_COVERAGE`:
-  the random sequences do not reach those paths (merges, losing boards, `fromString`).
-  This agrees with its low branch coverage on `Board` (67%).
+- **Manual:** of the 16 mutants not detected, 12 are in `repOk()` (10 in `Board`, 2 in
+  `Cell`): its `return false` lines, its loops and `size <= 0` changed to `size < 0`.
+  Only an invalid object would show them, and none can be built. The other 4 are
+  equivalent: one more padding cell in `collapseLine` that is never read, the result
+  of `addRandomTile()` that nobody uses (2 mutants), and `< 0.9` changed to `<= 0.9`.
+- **Mutation found one missing manual test.** The mutant that turns
+  `random.nextDouble() < 0.9 ? 2 : 4` around (90% of new tiles are 4) survived: no
+  test checked the 90/10 rule. `BoardTest.aboutOneNewTileInTenIsA4` builds 1000
+  boards with fixed seeds and checks that about 10% of the 2000 new tiles are 4.
+- **Randoop and EvoSuite:** low on `Board` because of `NO_COVERAGE` (50 and 33
+  mutants): their random sequences rarely reach merges, lost boards or
+  `fromString`. Where they do reach the code, they detect almost as much as the
+  manual tests (strength 87% for both, 97% for the manual suite), because their
+  regression assertions record exact outputs.
+- **The `assert repOk()` inside `Board` kill mutants.** Without `-ea`, Randoop
+  scores 54% on `Board` and 72% on `Cell`; with it, 65% and 92%.
+- PIT with all the suites together could not be measured: its coverage step
+  stopped with an error (`Coverage generation minion exited abnormally`), so only
+  the per-technique scores are given.
 
 ## What the oracle of each technique can see
 

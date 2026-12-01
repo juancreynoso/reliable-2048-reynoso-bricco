@@ -67,6 +67,10 @@
                         <param>randoopTests.*.RegressionTest?</param>
                     </targetTests>
                     <threads>4</threads>
+                    <!-- with assertions on, as in mvn test: the assert repOk() inside Board also kills mutants -->
+                    <jvmArgs>
+                        <value>-ea</value>
+                    </jvmArgs>
                     <timestampedReports>false</timestampedReports>
                     <outputFormats>
                         <format>HTML</format>

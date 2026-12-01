@@ -30,7 +30,7 @@ Note that:
 
 Randoop's `Board` score isn't in the table above because, when it was measured, that suite was excluded in `pom.xml`: its non-determinism (Phase 3.1) broke the build. That exclusion no longer exists: once `Board` got a seeded `Random` (Phase 3.3 of `TESTING-RESULTS.md`), the Randoop suite of `Board` was regenerated and is part of the build and of PIT.
 
-**Re-measured on the final code (2026-12-01)**, with the same method (`-DtargetTests=<technique's test classes>`; `Board` has 192 mutants and `Cell` 39 now): Manual `Board` 92% (177/192), `Cell` 95% (37/39); Randoop `Board` 54% (104/192), `Cell` 72% (28/39). EvoSuite could not be re-measured: PIT ended every mutant in `RUN_ERROR` with its tests. The full set of figures is in the last section of `TESTING-RESULTS.md`.
+**Re-measured on the final code (2026-12-01)**, with the same method (`-DtargetTests=<technique's test classes>`, with `-ea`; `Board` has 192 mutants and `Cell` 39 now): Manual `Board` 93% (178/192), `Cell` 95% (37/39); Randoop `Board` 65% (124/192), `Cell` 92% (36/39); EvoSuite `Board` 72% (139/192), `Cell` 92% (36/39). The full set of figures is in the last section of `TESTING-RESULTS.md`.
 
 ### EvoSuite vs. Randoop comparison
 
@@ -409,7 +409,7 @@ The professor reviewed the assignments with us. His points: the manual tests wer
 | win by merging; lose only without merges (corner and border cases) | `mergingTwo1024TilesWinsTheGame`, `aFullBoardWith...` |
 | the CLI: one win message, end of input, invalid keys | `MainCLITest` |
 
-Four of these tests failed on the code: they found bugs of section 5.
+Four of these tests failed on the code: they found bugs of section 5. Measuring coverage and mutation (section 9) found five more missing manual tests: four rejections of `fromString` and the 90/10 rule of new tiles. There are 119 manual tests now.
 
 ## 2. Stronger `repOk()`, checked by Randoop (`@CheckRep`)
 
@@ -427,6 +427,8 @@ Four of these tests failed on the code: they found bugs of section 5.
 ## 3. EvoSuite finds bugs (`-Dcheck_contracts=true`)
 
 EvoSuite's assertions are regression assertions, so by itself it never reports a bug. With `-Dcheck_contracts=true` it also checks general contracts (an `AssertionError` from our `assert repOk()`, undeclared exceptions, `NullPointerException`, `equals`/`hashCode`), and every violation becomes a failing test. It found the undocumented `NullPointerException` of `canMergeWith(null)`, `mergeWith(null)` and `new Board((Board) null)`, now fixed. On the current code it reports only false positives: documented exceptions that EvoSuite 1.0.6 flags anyway, and loops on 16×16 boards that EvoSuite's own runtime stops after 10,000 iterations. `runEvosuite.sh` moves those failing tests out of `src/test` so that `mvn test` stays green.
+
+The generated tests are **plain JUnit** (`-Dno_runtime_dependency=true -Dreplace_calls=false`): no `EvoRunner`, no scaffolding, no mocks. The mocks were only needed while `Board` used `Math.random()`. Without EvoSuite's runner, PIT can measure these tests (the runner changes `Cell` and `Board` to mock them, and PIT cannot insert mutants into classes changed that way) and Daikon can trace them like any other test.
 
 ## 4. Fuzzing with a model of the game as the oracle
 
@@ -453,7 +455,7 @@ It found four bugs (section 5): the crash when the input ends without `q`, and t
 
 ## 6. Daikon with all the tests of all the tools
 
-`runDaikon.sh` traces, in one run: the manual tests (114), Randoop (1,079), EvoSuite (91) and **1,000** fuzzed games of 50–1000 moves (half from grammar boards). Then it runs **one** Daikon inference over everything (`daikon-output-all.txt`). EvoSuite's runner needs Java 8 and Chicory Java 11+, so the script traces a plain-JUnit copy of the EvoSuite tests; without EvoSuite's mocks 24 of them fail their recorded assertions, but they are traced all the same. The traces are not kept in git (about 360 MB, 14 minutes to generate); the script regenerates them.
+`runDaikon.sh` traces, in one run: the manual tests (119), Randoop (1,079), EvoSuite (79) and **1,000** fuzzed games of 50–1000 moves (half from grammar boards). Then it runs **one** Daikon inference over everything (`daikon-output-all.txt`). The traces are not kept in git (about 360 MB, 14 minutes to generate); the script regenerates them.
 
 Classification of the main invariants:
 
@@ -465,7 +467,7 @@ Classification of the main invariants:
 | `Cell.mergeWith` EXIT | `2 * this.value - return.value == 0` | Correct and useful: the real postcondition |
 | `Cell.canMergeWith` EXIT | `return ==> equal values, >= 2, < MAX_VALUE` | Correct but too weak: one direction of the ⇔ (the `can_merge` case of OASIs) |
 | `Cell.equals` EXIT | `return ==> o != null && o is a Cell` | Correct but trivial |
-| `Board` OBJECT | `size == size(grid[])`, `1 <= size <= MAX_SIZE`, `score >= 0`, `random != null` | Correct and useful (`repOk()` clauses) |
+| `Board` OBJECT | `size == size(grid[])`, `size <= MAX_SIZE`, `score >= 0`, `random != null` | Correct and useful (`repOk()` clauses) |
 | `Board` OBJECT | `score % DEFAULT_SIZE == 0` | Correct and useful: it is `score % 4 == 0`, a `repOk()` clause |
 | `Board` OBJECT | `grid != null`, `grid[] elements != null` | Correct but trivial |
 | `Board` OBJECT | `WINNING_VALUE > size`, `size < DEFAULT_SEED`, `score != DEFAULT_SEED` | Spurious: comparisons with unrelated constants |
@@ -487,10 +489,10 @@ Each source alone is biased (the tests use few sizes, Randoop builds odd boards,
 - Good: the `cell` tests that merge two empty cells and expect `IllegalArgumentException("Cannot merge cells: . and .")`, a documented rule. `board.RegressionTest0.test120` plays four moves and checks the score (8): it fails if a move or the score changes.
 - Bad: `cell.RegressionTest0.test002` only tests `java.lang.Object.getClass()`, which is not our code. `board.RegressionTest0.test030` builds a `Position` and checks nothing. The 93 tests that compare a whole `toString()` break on any change of format, even when the game is still right.
 
-**EvoSuite** (91 tests).
+**EvoSuite** (79 tests).
 
-- Good: `Board_ESTest.test28` checks that a negative `Position` is rejected and verifies where the exception comes from; `Cell_ESTest.test18` checks that 2 and 2^30 cannot merge.
-- Bad: `Board_ESTest.test01` asserts the same five constants (`MAX_SIZE`, `DEFAULT_SEED`, ...) after every call. That is the price of `assertion_strategy=ALL`, which keeps every assertion so that the generation is reproducible. Twenty-one `Board` tests compare a whole `toString()`.
+- Good: `Board_ESTest.test29` checks that a negative `Position` is rejected; `Cell_ESTest.test21` checks that 2 and 2^30 cannot merge. `Board_ESTest.test05` plays three moves and checks the score (4) and that the third move changes nothing.
+- Bad: the same `test05` asserts the five constants of `Board` (`MAX_SIZE`, `DEFAULT_SEED`, ...) after every call. That is the price of `assertion_strategy=ALL`, which keeps every assertion so that the generation is reproducible. `Board_ESTest.test28` compares a whole `toString()`.
 
 In both tools the assertions record what the code did, so their value depends on the oracle we add: `@CheckRep`, `assert repOk()` and contract checking are what make them find bugs.
 
@@ -508,4 +510,21 @@ Each script can be read and explained in a few minutes:
 
 The four `moveX` methods of `Board` delegate to one `move(Direction)`.
 
-**Final state:** `./mvn8 clean test` runs **1284 tests** (114 manual + 1,079 Randoop + 91 EvoSuite), 0 failures, the same on repeated runs.
+## 9. Coverage and mutation of each technique
+
+Measured on the final code, each technique on its own (details and commands in the last section of `TESTING-RESULTS.md`):
+
+| Technique | Tests | `Board` instr. / branches | `Cell` instr. / branches | Mutation `Board` | Mutation `Cell` |
+|---|---:|:---:|:---:|:---:|:---:|
+| Manual | 119 | 95% / 89% | 98% / 92% | 93% | 95% |
+| Randoop | 1,079 | 75% / 67% | 93% / 92% | 65% | 92% |
+| EvoSuite | 79 | 84% / 76% | 97% / 89% | 72% | 92% |
+| All together | 1,277 | 95% / 91% | 98% / 92% | — | — |
+
+- The manual tests are the best on both measures, with the fewest tests per covered line.
+- What no suite covers is unreachable: the `return false` branches of `repOk()` and the failing side of each `assert repOk()`.
+- Where Randoop and EvoSuite reach the code they detect almost as many mutants as the manual tests (87% of the covered mutants, against 97%): their low `Board` scores come from code they never reach (merges, lost boards, `fromString`).
+- The `assert repOk()` inside `Board` work as an oracle for the generated tests: without `-ea`, Randoop's score on `Board` drops from 65% to 54%.
+- Both measures found missing manual tests: coverage, four rejections of `fromString`; mutation, the 90/10 rule of new tiles (`aboutOneNewTileInTenIsA4`).
+
+**Final state:** `./mvn8 clean test` runs **1277 tests** (119 manual + 1,079 Randoop + 79 EvoSuite), 0 failures, the same on repeated runs.

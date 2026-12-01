@@ -1,19 +1,16 @@
 Daikon version 5.9.0, released September 1, 2026; http://plse.cs.washington.edu/daikon.
 Reading declaration files                                                                                                                                                               Processing trace data; reading 1003 dtrace files:
-[2026-11-23T19:10:18.087474]:                                                  [2026-11-23T19:10:19.094377]: Reading daikon-traces/all/Randoop.dtrace.gz (l...[2026-11-23T19:10:20.104528]: Reading daikon-traces/all/fuzzer/MainCLI-002.d...[2026-11-23T19:10:21.114703]: Reading daikon-traces/all/fuzzer/MainCLI-006.d...[2026-11-23T19:10:22.124822]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:23.134994]: Reading daikon-traces/all/fuzzer/MainCLI-018.d...[2026-11-23T19:10:24.145140]: Reading daikon-traces/all/fuzzer/MainCLI-024.d...[2026-11-23T19:10:25.151641]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:26.156599]: Reading daikon-traces/all/fuzzer/MainCLI-036.d...[2026-11-23T19:10:27.166712]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:28.169878]: Reading daikon-traces/all/fuzzer/MainCLI-046.d...[2026-11-23T19:10:29.175922]: Reading daikon-traces/all/fuzzer/MainCLI-052.d...[2026-11-23T19:10:30.185905]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:31.186457]: Reading daikon-traces/all/fuzzer/MainCLI-065.d...[2026-11-23T19:10:32.196301]: Reading daikon-traces/all/fuzzer/MainCLI-072.d...[2026-11-23T19:10:33.205140]: Reading daikon-traces/all/fuzzer/MainCLI-078.d...[2026-11-23T19:10:34.210179]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:35.212796]: Reading daikon-traces/all/fuzzer/MainCLI-088.d...[2026-11-23T19:10:36.222961]: Reading daikon-traces/all/fuzzer/MainCLI-095.d...[2026-11-23T19:10:37.233235]: Reading daikon-traces/all/fuzzer/MainCLI-101.d...[2026-11-23T19:10:38.243376]: Reading daikon-traces/all/fuzzer/MainCLI-108.d...[2026-11-23T19:10:39.253525]: Reading daikon-traces/all/fuzzer/MainCLI-114.d...[2026-11-23T19:10:40.262637]: Reading daikon-traces/all/fuzzer/MainCLI-120.d...[2026-11-23T19:10:41.272804]: Reading daikon-traces/all/fuzzer/MainCLI-124.d...[2026-11-23T19:10:42.275896]: Reading daikon-traces/all/fuzzer/MainCLI-131.d...[2026-11-23T19:10:43.286050]: Reading daikon-traces/all/fuzzer/MainCLI-136.d...[2026-11-23T19:10:44.296188]: Reading daikon-traces/all/fuzzer/MainCLI-144.d...[2026-11-23T19:10:45.306328]: Reading daikon-traces/all/fuzzer/MainCLI-150.d...[2026-11-23T19:10:46.310475]: Reading daikon-traces/all/fuzzer/MainCLI-156.d...[2026-11-23T19:10:47.320667]: Reading daikon-traces/all/fuzzer/MainCLI-162.d...[2026-11-23T19:10:48.331547]: Reading daikon-traces/all/fuzzer/MainCLI-168.d...[2026-11-23T19:10:49.332077]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:50.337348]: Reading daikon-traces/all/fuzzer/MainCLI-179.d...[2026-11-23T19:10:51.344909]: Reading daikon-traces/all/fuzzer/MainCLI-184.d...[2026-11-23T19:10:52.347309]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:53.357449]: Reading daikon-traces/all/fuzzer/MainCLI-194.d...[2026-11-23T19:10:54.366450]: Reading daikon-traces/all/fuzzer/MainCLI-201.d...[2026-11-23T19:10:55.376605]: Reading daikon-traces/all/fuzzer/MainCLI-206.d...[2026-11-23T19:10:56.386743]: Reading daikon-traces/all/fuzzer/MainCLI-211.d...[2026-11-23T19:10:57.396862]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:58.402719]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:10:59.412864]: Reading daikon-traces/all/fuzzer/MainCLI-225.d...[2026-11-23T19:11:00.419401]: Reading daikon-traces/all/fuzzer/MainCLI-230.d...[2026-11-23T19:11:01.426120]: Reading daikon-traces/all/fuzzer/MainCLI-236.d...[2026-11-23T19:11:02.436056]: Reading daikon-traces/all/fuzzer/MainCLI-244.d...[2026-11-23T19:11:03.446207]: Reading daikon-traces/all/fuzzer/MainCLI-248.d...[2026-11-23T19:11:04.456374]: Reading daikon-traces/all/fuzzer/MainCLI-256.d...[2026-11-23T19:11:05.461087]: Reading daikon-traces/all/fuzzer/MainCLI-263.d...[2026-11-23T19:11:06.471228]: Reading daikon-traces/all/fuzzer/MainCLI-269.d...[2026-11-23T19:11:07.481366]: Reading daikon-traces/all/fuzzer/MainCLI-274.d...[2026-11-23T19:11:08.485904]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:09.497688]: Reading daikon-traces/all/fuzzer/MainCLI-285.d...[2026-11-23T19:11:10.507831]: Reading daikon-traces/all/fuzzer/MainCLI-292.d...[2026-11-23T19:11:11.517942]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:12.522827]: Reading daikon-traces/all/fuzzer/MainCLI-304.d...[2026-11-23T19:11:13.525718]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:14.527841]: Reading daikon-traces/all/fuzzer/MainCLI-313.d...[2026-11-23T19:11:15.537537]: Reading daikon-traces/all/fuzzer/MainCLI-320.d...[2026-11-23T19:11:16.547659]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:17.552457]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:18.562586]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:19.571215]: Reading daikon-traces/all/fuzzer/MainCLI-342.d...[2026-11-23T19:11:20.577125]: Reading daikon-traces/all/fuzzer/MainCLI-348.d...[2026-11-23T19:11:21.587277]: Reading daikon-traces/all/fuzzer/MainCLI-354.d...[2026-11-23T19:11:22.596734]: Reading daikon-traces/all/fuzzer/MainCLI-358.d...[2026-11-23T19:11:23.606873]: Reading daikon-traces/all/fuzzer/MainCLI-364.d...[2026-11-23T19:11:24.617040]: Reading daikon-traces/all/fuzzer/MainCLI-370.d...[2026-11-23T19:11:25.627193]: Reading daikon-traces/all/fuzzer/MainCLI-376.d...[2026-11-23T19:11:26.635701]: Reading daikon-traces/all/fuzzer/MainCLI-382.d...[2026-11-23T19:11:27.645880]: Reading daikon-traces/all/fuzzer/MainCLI-388.d...[2026-11-23T19:11:28.656056]: Reading daikon-traces/all/fuzzer/MainCLI-394.d...[2026-11-23T19:11:29.666201]: Reading daikon-traces/all/fuzzer/MainCLI-400.d...[2026-11-23T19:11:30.677029]: Reading daikon-traces/all/fuzzer/MainCLI-406.d...[2026-11-23T19:11:31.687263]: Reading daikon-traces/all/fuzzer/MainCLI-412.d...[2026-11-23T19:11:32.688302]: Reading daikon-traces/all/fuzzer/MainCLI-417.d...[2026-11-23T19:11:33.692139]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:34.702269]: Reading daikon-traces/all/fuzzer/MainCLI-426.d...[2026-11-23T19:11:35.712410]: Reading daikon-traces/all/fuzzer/MainCLI-432.d...[2026-11-23T19:11:36.713094]: Reading daikon-traces/all/fuzzer/MainCLI-436.d...[2026-11-23T19:11:37.723231]: Reading daikon-traces/all/fuzzer/MainCLI-443.d...[2026-11-23T19:11:38.733385]: Reading daikon-traces/all/fuzzer/MainCLI-449.d...[2026-11-23T19:11:39.743531]: Reading daikon-traces/all/fuzzer/MainCLI-454.d...[2026-11-23T19:11:40.754303]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:41.764448]: Reading daikon-traces/all/fuzzer/MainCLI-464.d...[2026-11-23T19:11:42.774594]: Reading daikon-traces/all/fuzzer/MainCLI-471.d...[2026-11-23T19:11:43.784731]: Reading daikon-traces/all/fuzzer/MainCLI-477.d...[2026-11-23T19:11:44.794269]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:45.804429]: Reading daikon-traces/all/fuzzer/MainCLI-488.d...[2026-11-23T19:11:46.814316]: Reading daikon-traces/all/fuzzer/MainCLI-496.d...[2026-11-23T19:11:47.819517]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:48.829665]: Reading daikon-traces/all/fuzzer/MainCLI-508.d...[2026-11-23T19:11:49.834805]: Reading daikon-traces/all/fuzzer/MainCLI-512.d...[2026-11-23T19:11:50.845297]: Reading daikon-traces/all/fuzzer/MainCLI-518.d...[2026-11-23T19:11:51.852038]: Reading daikon-traces/all/fuzzer/MainCLI-523.d...[2026-11-23T19:11:52.858292]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:53.868453]: Reading daikon-traces/all/fuzzer/MainCLI-532.d...[2026-11-23T19:11:54.878602]: Reading daikon-traces/all/fuzzer/MainCLI-538.d...[2026-11-23T19:11:55.881184]: Reading daikon-traces/all/fuzzer/MainCLI-544.d...[2026-11-23T19:11:56.887884]: Reading daikon-traces/all/fuzzer/MainCLI-550.d...[2026-11-23T19:11:57.892885]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:11:58.901950]: Reading daikon-traces/all/fuzzer/MainCLI-563.d...[2026-11-23T19:11:59.908916]: Reading daikon-traces/all/fuzzer/MainCLI-570.d...[2026-11-23T19:12:00.918660]: Reading daikon-traces/all/fuzzer/MainCLI-575.d...[2026-11-23T19:12:01.921538]: Reading daikon-traces/all/fuzzer/MainCLI-580.d...[2026-11-23T19:12:02.931684]: Reading daikon-traces/all/fuzzer/MainCLI-586.d...[2026-11-23T19:12:03.937559]: Reading daikon-traces/all/fuzzer/MainCLI-594.d...[2026-11-23T19:12:04.947711]: Reading daikon-traces/all/fuzzer/MainCLI-599.d...[2026-11-23T19:12:05.951856]: Reading daikon-traces/all/fuzzer/MainCLI-604.d...[2026-11-23T19:12:06.962020]: Reading daikon-traces/all/fuzzer/MainCLI-610.d...[2026-11-23T19:12:07.968412]: Reading daikon-traces/all/fuzzer/MainCLI-614.d...[2026-11-23T19:12:08.978564]: Reading daikon-traces/all/fuzzer/MainCLI-620.d...[2026-11-23T19:12:09.988708]: Reading daikon-traces/all/fuzzer/MainCLI-626.d...[2026-11-23T19:12:10.998979]: Reading daikon-traces/all/fuzzer/MainCLI-631.d...[2026-11-23T19:12:12.009940]: Reading daikon-traces/all/fuzzer/MainCLI-637.d...[2026-11-23T19:12:13.020097]: Reading daikon-traces/all/fuzzer/MainCLI-643.d...[2026-11-23T19:12:14.026088]: Reading daikon-traces/all/fuzzer/MainCLI-648.d...[2026-11-23T19:12:15.027168]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:16.037322]: Reading daikon-traces/all/fuzzer/MainCLI-661.d...[2026-11-23T19:12:17.047471]: Reading daikon-traces/all/fuzzer/MainCLI-666.d...[2026-11-23T19:12:18.051689]: Reading daikon-traces/all/fuzzer/MainCLI-672.d...[2026-11-23T19:12:19.061825]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:20.068289]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:21.077521]: Reading daikon-traces/all/fuzzer/MainCLI-688.d...[2026-11-23T19:12:22.084181]: Reading daikon-traces/all/fuzzer/MainCLI-694.d...[2026-11-23T19:12:23.095069]: Reading daikon-traces/all/fuzzer/MainCLI-701.d...[2026-11-23T19:12:24.101455]: Reading daikon-traces/all/fuzzer/MainCLI-706.d...[2026-11-23T19:12:25.106052]: Reading daikon-traces/all/fuzzer/MainCLI-710.d...[2026-11-23T19:12:26.116222]: Reading daikon-traces/all/fuzzer/MainCLI-716.d...[2026-11-23T19:12:27.126413]: Reading daikon-traces/all/fuzzer/MainCLI-722.d...[2026-11-23T19:12:28.136568]: Reading daikon-traces/all/fuzzer/MainCLI-728.d...[2026-11-23T19:12:29.142879]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:30.151490]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:31.154391]: Reading daikon-traces/all/fuzzer/MainCLI-744.d...[2026-11-23T19:12:32.156403]: Reading daikon-traces/all/fuzzer/MainCLI-749.d...[2026-11-23T19:12:33.164443]: Reading daikon-traces/all/fuzzer/MainCLI-756.d...[2026-11-23T19:12:34.165330]: Reading daikon-traces/all/fuzzer/MainCLI-762.d...[2026-11-23T19:12:35.175494]: Reading daikon-traces/all/fuzzer/MainCLI-768.d...[2026-11-23T19:12:36.185648]: Reading daikon-traces/all/fuzzer/MainCLI-774.d...[2026-11-23T19:12:37.195786]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:38.205936]: Reading daikon-traces/all/fuzzer/MainCLI-788.d...[2026-11-23T19:12:39.209797]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:40.219948]: Reading daikon-traces/all/fuzzer/MainCLI-799.d...[2026-11-23T19:12:41.226482]: Reading daikon-traces/all/fuzzer/MainCLI-804.d...[2026-11-23T19:12:42.236631]: Reading daikon-traces/all/fuzzer/MainCLI-810.d...[2026-11-23T19:12:43.246782]: Reading daikon-traces/all/fuzzer/MainCLI-816.d...[2026-11-23T19:12:44.257290]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:45.267449]: Reading daikon-traces/all/fuzzer/MainCLI-826.d...[2026-11-23T19:12:46.277617]: Reading daikon-traces/all/fuzzer/MainCLI-832.d...[2026-11-23T19:12:47.284786]: Reading daikon-traces/all/fuzzer/MainCLI-838.d...[2026-11-23T19:12:48.294904]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:49.305086]: Reading daikon-traces/all/fuzzer/MainCLI-848.d...[2026-11-23T19:12:50.312133]: Reading daikon-traces/all/fuzzer/MainCLI-855.d...[2026-11-23T19:12:51.314412]: Reading daikon-traces/all/fuzzer/MainCLI-861.d...[2026-11-23T19:12:52.324563]: Reading daikon-traces/all/fuzzer/MainCLI-866.d...[2026-11-23T19:12:53.334710]: Reading daikon-traces/all/fuzzer/MainCLI-871.d...[2026-11-23T19:12:54.337616]: Reading daikon-traces/all/fuzzer/MainCLI-877.d...[2026-11-23T19:12:55.347692]: Reading daikon-traces/all/fuzzer/MainCLI-884.d...[2026-11-23T19:12:56.351154]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:12:57.361293]: Reading daikon-traces/all/fuzzer/MainCLI-894.d...[2026-11-23T19:12:58.367891]: Reading daikon-traces/all/fuzzer/MainCLI-900.d...[2026-11-23T19:12:59.378085]: Reading daikon-traces/all/fuzzer/MainCLI-906.d...[2026-11-23T19:13:00.384435]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:01.394558]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:02.401132]: Reading daikon-traces/all/fuzzer/MainCLI-920.d...[2026-11-23T19:13:03.411298]: Reading daikon-traces/all/fuzzer/MainCLI-925.d...[2026-11-23T19:13:04.421476]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:05.431622]: Reading daikon-traces/all/fuzzer/MainCLI-936.d...[2026-11-23T19:13:06.434438]: Reading daikon-traces/all/fuzzer/MainCLI-942.d...[2026-11-23T19:13:07.444591]: Reading daikon-traces/all/fuzzer/MainCLI-948.d...[2026-11-23T19:13:08.450350]: Reading daikon-traces/all/fuzzer/MainCLI-954.d...[2026-11-23T19:13:09.452480]: Reading daikon-traces/all/fuzzer/MainCLI-960.d...[2026-11-23T19:13:10.460990]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:11.469669]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:12.479848]: Reading daikon-traces/all/fuzzer/MainCLI-978.d...[2026-11-23T19:13:13.484261]: Checking size of daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:14.494412]: Reading daikon-traces/all/fuzzer/MainCLI-988.d...[2026-11-23T19:13:15.500939]: Reading daikon-traces/all/fuzzer/MainCLI-994.d...
-No return from procedure observed 70 times.  Unmatched entries are ignored!
+[2026-12-01T19:30:30.431795]:                                                  [2026-12-01T19:30:31.436985]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:30:32.442108]: Reading daikon-traces/all/fuzzer/MainCLI-002.d...[2026-12-01T19:30:33.447281]: Reading daikon-traces/all/fuzzer/MainCLI-007.d...[2026-12-01T19:30:34.452476]: Reading daikon-traces/all/fuzzer/MainCLI-014.d...[2026-12-01T19:30:35.453531]: Reading daikon-traces/all/fuzzer/MainCLI-020.d...[2026-12-01T19:30:36.455552]: Reading daikon-traces/all/fuzzer/MainCLI-026.d...[2026-12-01T19:30:37.460709]: Reading daikon-traces/all/fuzzer/MainCLI-032.d...[2026-12-01T19:30:38.465856]: Reading daikon-traces/all/fuzzer/MainCLI-037.d...[2026-12-01T19:30:39.470996]: Reading daikon-traces/all/fuzzer/MainCLI-041.d...[2026-12-01T19:30:40.475906]: Reading daikon-traces/all/fuzzer/MainCLI-048.d...[2026-12-01T19:30:41.477544]: Reading daikon-traces/all/fuzzer/MainCLI-054.d...[2026-12-01T19:30:42.482719]: Reading daikon-traces/all/fuzzer/MainCLI-060.d...[2026-12-01T19:30:43.487889]: Reading daikon-traces/all/fuzzer/MainCLI-067.d...[2026-12-01T19:30:44.492763]: Reading daikon-traces/all/fuzzer/MainCLI-074.d...[2026-12-01T19:30:45.497909]: Reading daikon-traces/all/fuzzer/MainCLI-079.d...[2026-12-01T19:30:46.499896]: Reading daikon-traces/all/fuzzer/MainCLI-085.d...[2026-12-01T19:30:47.506876]: Reading daikon-traces/all/fuzzer/MainCLI-090.d...[2026-12-01T19:30:48.512035]: Reading daikon-traces/all/fuzzer/MainCLI-097.d...[2026-12-01T19:30:49.517191]: Reading daikon-traces/all/fuzzer/MainCLI-103.d...[2026-12-01T19:30:50.517544]: Reading daikon-traces/all/fuzzer/MainCLI-110.d...[2026-12-01T19:30:51.522703]: Reading daikon-traces/all/fuzzer/MainCLI-116.d...[2026-12-01T19:30:52.527858]: Reading daikon-traces/all/fuzzer/MainCLI-121.d...[2026-12-01T19:30:53.533019]: Reading daikon-traces/all/fuzzer/MainCLI-126.d...[2026-12-01T19:30:54.538181]: Reading daikon-traces/all/fuzzer/MainCLI-132.d...[2026-12-01T19:30:55.543315]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:30:56.548501]: Reading daikon-traces/all/fuzzer/MainCLI-144.d...[2026-12-01T19:30:57.553619]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:30:58.558927]: Reading daikon-traces/all/fuzzer/MainCLI-157.d...[2026-12-01T19:30:59.564044]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:00.569170]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:01.574325]: Reading daikon-traces/all/fuzzer/MainCLI-174.d...[2026-12-01T19:31:02.579444]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:03.580897]: Reading daikon-traces/all/fuzzer/MainCLI-184.d...[2026-12-01T19:31:04.586051]: Reading daikon-traces/all/fuzzer/MainCLI-190.d...[2026-12-01T19:31:05.591196]: Reading daikon-traces/all/fuzzer/MainCLI-195.d...[2026-12-01T19:31:06.596319]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:07.600590]: Reading daikon-traces/all/fuzzer/MainCLI-206.d...[2026-12-01T19:31:08.606451]: Reading daikon-traces/all/fuzzer/MainCLI-211.d...[2026-12-01T19:31:09.611613]: Reading daikon-traces/all/fuzzer/MainCLI-217.d...[2026-12-01T19:31:10.616777]: Reading daikon-traces/all/fuzzer/MainCLI-222.d...[2026-12-01T19:31:11.621950]: Reading daikon-traces/all/fuzzer/MainCLI-225.d...[2026-12-01T19:31:12.627136]: Reading daikon-traces/all/fuzzer/MainCLI-230.d...[2026-12-01T19:31:13.632300]: Reading daikon-traces/all/fuzzer/MainCLI-236.d...[2026-12-01T19:31:14.637742]: Reading daikon-traces/all/fuzzer/MainCLI-243.d...[2026-12-01T19:31:15.642873]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:16.648250]: Reading daikon-traces/all/fuzzer/MainCLI-254.d...[2026-12-01T19:31:17.653411]: Reading daikon-traces/all/fuzzer/MainCLI-262.d...[2026-12-01T19:31:18.658608]: Reading daikon-traces/all/fuzzer/MainCLI-268.d...[2026-12-01T19:31:19.663746]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:20.668896]: Reading daikon-traces/all/fuzzer/MainCLI-278.d...[2026-12-01T19:31:21.674041]: Reading daikon-traces/all/fuzzer/MainCLI-284.d...[2026-12-01T19:31:22.679145]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:23.684297]: Reading daikon-traces/all/fuzzer/MainCLI-298.d...[2026-12-01T19:31:24.689444]: Reading daikon-traces/all/fuzzer/MainCLI-303.d...[2026-12-01T19:31:25.694576]: Reading daikon-traces/all/fuzzer/MainCLI-309.d...[2026-12-01T19:31:26.699731]: Reading daikon-traces/all/fuzzer/MainCLI-312.d...[2026-12-01T19:31:27.703623]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:28.708854]: Reading daikon-traces/all/fuzzer/MainCLI-324.d...[2026-12-01T19:31:29.711218]: Reading daikon-traces/all/fuzzer/MainCLI-330.d...[2026-12-01T19:31:30.716382]: Reading daikon-traces/all/fuzzer/MainCLI-337.d...[2026-12-01T19:31:31.716963]: Reading daikon-traces/all/fuzzer/MainCLI-342.d...[2026-12-01T19:31:32.722128]: Reading daikon-traces/all/fuzzer/MainCLI-347.d...[2026-12-01T19:31:33.727277]: Reading daikon-traces/all/fuzzer/MainCLI-354.d...[2026-12-01T19:31:34.731627]: Reading daikon-traces/all/fuzzer/MainCLI-358.d...[2026-12-01T19:31:35.736647]: Reading daikon-traces/all/fuzzer/MainCLI-364.d...[2026-12-01T19:31:36.741773]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:37.746890]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:38.750136]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:39.755307]: Reading daikon-traces/all/fuzzer/MainCLI-388.d...[2026-12-01T19:31:40.760188]: Reading daikon-traces/all/fuzzer/MainCLI-394.d...[2026-12-01T19:31:41.765093]: Reading daikon-traces/all/fuzzer/MainCLI-400.d...[2026-12-01T19:31:42.770069]: Reading daikon-traces/all/fuzzer/MainCLI-406.d...[2026-12-01T19:31:43.775034]: Reading daikon-traces/all/fuzzer/MainCLI-412.d...[2026-12-01T19:31:44.780205]: Reading daikon-traces/all/fuzzer/MainCLI-417.d...[2026-12-01T19:31:45.784731]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:46.789783]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:47.791539]: Reading daikon-traces/all/fuzzer/MainCLI-432.d...[2026-12-01T19:31:48.796707]: Reading daikon-traces/all/fuzzer/MainCLI-436.d...[2026-12-01T19:31:49.801838]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:50.807248]: Reading daikon-traces/all/fuzzer/MainCLI-449.d...[2026-12-01T19:31:51.812411]: Reading daikon-traces/all/fuzzer/MainCLI-454.d...[2026-12-01T19:31:52.817571]: Reading daikon-traces/all/fuzzer/MainCLI-460.d...[2026-12-01T19:31:53.822739]: Reading daikon-traces/all/fuzzer/MainCLI-464.d...[2026-12-01T19:31:54.827898]: Reading daikon-traces/all/fuzzer/MainCLI-471.d...[2026-12-01T19:31:55.833075]: Reading daikon-traces/all/fuzzer/MainCLI-477.d...[2026-12-01T19:31:56.838198]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:31:57.843350]: Reading daikon-traces/all/fuzzer/MainCLI-488.d...[2026-12-01T19:31:58.848513]: Reading daikon-traces/all/fuzzer/MainCLI-496.d...[2026-12-01T19:31:59.853675]: Reading daikon-traces/all/fuzzer/MainCLI-502.d...[2026-12-01T19:32:00.858829]: Reading daikon-traces/all/fuzzer/MainCLI-508.d...[2026-12-01T19:32:01.862763]: Reading daikon-traces/all/fuzzer/MainCLI-512.d...[2026-12-01T19:32:02.867937]: Reading daikon-traces/all/fuzzer/MainCLI-518.d...[2026-12-01T19:32:03.873115]: Reading daikon-traces/all/fuzzer/MainCLI-523.d...[2026-12-01T19:32:04.878242]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:05.883396]: Reading daikon-traces/all/fuzzer/MainCLI-532.d...[2026-12-01T19:32:06.888548]: Reading daikon-traces/all/fuzzer/MainCLI-538.d...[2026-12-01T19:32:07.893696]: Reading daikon-traces/all/fuzzer/MainCLI-544.d...[2026-12-01T19:32:08.898864]: Reading daikon-traces/all/fuzzer/MainCLI-550.d...[2026-12-01T19:32:09.904061]: Reading daikon-traces/all/fuzzer/MainCLI-557.d...[2026-12-01T19:32:10.909223]: Reading daikon-traces/all/fuzzer/MainCLI-563.d...[2026-12-01T19:32:11.917360]: Reading daikon-traces/all/fuzzer/MainCLI-570.d...[2026-12-01T19:32:12.922478]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:13.927591]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:14.932708]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:15.937857]: Reading daikon-traces/all/fuzzer/MainCLI-594.d...[2026-12-01T19:32:16.942980]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:17.948132]: Reading daikon-traces/all/fuzzer/MainCLI-604.d...[2026-12-01T19:32:18.953308]: Reading daikon-traces/all/fuzzer/MainCLI-610.d...[2026-12-01T19:32:19.958443]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:20.963594]: Reading daikon-traces/all/fuzzer/MainCLI-621.d...[2026-12-01T19:32:21.965813]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:22.971118]: Reading daikon-traces/all/fuzzer/MainCLI-632.d...[2026-12-01T19:32:23.976264]: Reading daikon-traces/all/fuzzer/MainCLI-638.d...[2026-12-01T19:32:24.981416]: Reading daikon-traces/all/fuzzer/MainCLI-644.d...[2026-12-01T19:32:25.986565]: Reading daikon-traces/all/fuzzer/MainCLI-650.d...[2026-12-01T19:32:26.991727]: Reading daikon-traces/all/fuzzer/MainCLI-657.d...[2026-12-01T19:32:27.996891]: Reading daikon-traces/all/fuzzer/MainCLI-662.d...[2026-12-01T19:32:29.002057]: Reading daikon-traces/all/fuzzer/MainCLI-668.d...[2026-12-01T19:32:30.007213]: Reading daikon-traces/all/fuzzer/MainCLI-672.d...[2026-12-01T19:32:31.012349]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:32.017520]: Reading daikon-traces/all/fuzzer/MainCLI-684.d...[2026-12-01T19:32:33.026318]: Reading daikon-traces/all/fuzzer/MainCLI-690.d...[2026-12-01T19:32:34.031498]: Reading daikon-traces/all/fuzzer/MainCLI-696.d...[2026-12-01T19:32:35.036708]: Reading daikon-traces/all/fuzzer/MainCLI-702.d...[2026-12-01T19:32:36.037410]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:37.042573]: Reading daikon-traces/all/fuzzer/MainCLI-712.d...[2026-12-01T19:32:38.043999]: Reading daikon-traces/all/fuzzer/MainCLI-718.d...[2026-12-01T19:32:39.046105]: Reading daikon-traces/all/fuzzer/MainCLI-724.d...[2026-12-01T19:32:40.048565]: Reading daikon-traces/all/fuzzer/MainCLI-730.d...[2026-12-01T19:32:41.053686]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:42.058854]: Reading daikon-traces/all/fuzzer/MainCLI-740.d...[2026-12-01T19:32:43.064023]: Reading daikon-traces/all/fuzzer/MainCLI-745.d...[2026-12-01T19:32:44.069787]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:45.074944]: Reading daikon-traces/all/fuzzer/MainCLI-758.d...[2026-12-01T19:32:46.080101]: Reading daikon-traces/all/fuzzer/MainCLI-764.d...[2026-12-01T19:32:47.085258]: Reading daikon-traces/all/fuzzer/MainCLI-770.d...[2026-12-01T19:32:48.090423]: Reading daikon-traces/all/fuzzer/MainCLI-777.d...[2026-12-01T19:32:49.095598]: Reading daikon-traces/all/fuzzer/MainCLI-784.d...[2026-12-01T19:32:50.100760]: Reading daikon-traces/all/fuzzer/MainCLI-790.d...[2026-12-01T19:32:51.105903]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:52.111077]: Reading daikon-traces/all/fuzzer/MainCLI-801.d...[2026-12-01T19:32:53.116250]: Reading daikon-traces/all/fuzzer/MainCLI-806.d...[2026-12-01T19:32:54.122860]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:55.128069]: Reading daikon-traces/all/fuzzer/MainCLI-818.d...[2026-12-01T19:32:56.130139]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:57.135274]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:32:58.140434]: Reading daikon-traces/all/fuzzer/MainCLI-834.d...[2026-12-01T19:32:59.145598]: Reading daikon-traces/all/fuzzer/MainCLI-840.d...[2026-12-01T19:33:00.150178]: Reading daikon-traces/all/fuzzer/MainCLI-846.d...[2026-12-01T19:33:01.154383]: Reading daikon-traces/all/fuzzer/MainCLI-850.d...[2026-12-01T19:33:02.155973]: Reading daikon-traces/all/fuzzer/MainCLI-857.d...[2026-12-01T19:33:03.157624]: Reading daikon-traces/all/fuzzer/MainCLI-862.d...[2026-12-01T19:33:04.162828]: Reading daikon-traces/all/fuzzer/MainCLI-866.d...[2026-12-01T19:33:05.168729]: Reading daikon-traces/all/fuzzer/MainCLI-873.d...[2026-12-01T19:33:06.175130]: Reading daikon-traces/all/fuzzer/MainCLI-879.d...[2026-12-01T19:33:07.180105]: Reading daikon-traces/all/fuzzer/MainCLI-885.d...[2026-12-01T19:33:08.185331]: Reading daikon-traces/all/fuzzer/MainCLI-890.d...[2026-12-01T19:33:09.190469]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:10.195626]: Reading daikon-traces/all/fuzzer/MainCLI-902.d...[2026-12-01T19:33:11.200775]: Reading daikon-traces/all/fuzzer/MainCLI-908.d...[2026-12-01T19:33:12.205914]: Reading daikon-traces/all/fuzzer/MainCLI-912.d...[2026-12-01T19:33:13.211027]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:14.214994]: Reading daikon-traces/all/fuzzer/MainCLI-921.d...[2026-12-01T19:33:15.220185]: Reading daikon-traces/all/fuzzer/MainCLI-927.d...[2026-12-01T19:33:16.225494]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:17.230657]: Reading daikon-traces/all/fuzzer/MainCLI-938.d...[2026-12-01T19:33:18.235835]: Reading daikon-traces/all/fuzzer/MainCLI-943.d...[2026-12-01T19:33:19.241]: Reading daikon-traces/all/fuzzer/MainCLI-950.dtra...[2026-12-01T19:33:20.246155]: Reading daikon-traces/all/fuzzer/MainCLI-956.d...[2026-12-01T19:33:21.247126]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:22.252288]: Reading daikon-traces/all/fuzzer/MainCLI-968.d...[2026-12-01T19:33:23.257461]: Reading daikon-traces/all/fuzzer/MainCLI-974.d...[2026-12-01T19:33:24.263049]: Checking size of daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:25.264851]: Reading daikon-traces/all/fuzzer/MainCLI-985.d...[2026-12-01T19:33:26.270175]: Reading daikon-traces/all/fuzzer/MainCLI-990.d...[2026-12-01T19:33:27.275321]: Reading daikon-traces/all/fuzzer/MainCLI-996.d...
+No return from procedure observed 62 times.  Unmatched entries are ignored!
 Unterminated calls:
   ar.edu.unrc.game2048.Cell.mergeWith(ar.edu.unrc.game2048.Cell) : 26 invocations
-  ar.edu.unrc.game2048.Board.getCell(int, int) : 2 invocations
-  ar.edu.unrc.game2048.Board.setCell(int, int, ar.edu.unrc.game2048.Cell) : 21 invocations
-  ar.edu.unrc.game2048.Board.fromString(java.lang.String) : 12 invocations
-  ar.edu.unrc.game2048.Board_ESTest.test63() : 1 invocation
-  ar.edu.unrc.game2048.Board.Board(ar.edu.unrc.game2048.Board) : 1 invocation
-  ar.edu.unrc.game2048.Board.validatePosition(int, int) : 3 invocations
-  ar.edu.unrc.game2048.Board_ESTest.test66() : 1 invocation
+  ar.edu.unrc.game2048.Board.getCell(int, int) : 1 invocation
+  ar.edu.unrc.game2048.Board.setCell(int, int, ar.edu.unrc.game2048.Cell) : 20 invocations
+  ar.edu.unrc.game2048.Board.validatePosition(int, int) : 2 invocations
   ar.edu.unrc.game2048.Board.Board(int, long) : 3 invocations
+  ar.edu.unrc.game2048.Board.fromString(java.lang.String) : 10 invocations
 End of report for procedures not returned from.  Unmatched entries are ignored!
-[2026-11-23T19:13:16.481420]: Finished reading daikon-traces/all/fuzzer/Main...[2026-11-23T19:13:16.481461]: Finished reading daikon-traces/all/fuzzer/Main...
+[2026-12-01T19:33:27.941040]: Finished reading daikon-traces/all/fuzzer/Main...[2026-12-01T19:33:27.941078]: Finished reading daikon-traces/all/fuzzer/Main...
                                                                                                                                                               ===========================================================================
 ar.edu.unrc.game2048.Board$Direction:::CLASS
 ar.edu.unrc.game2048.Board$Direction.UP != null
@@ -70,11 +67,9 @@ ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::ENTER
 ===========================================================================
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT654
 orig(this) == orig(o)
-this.row == 2
-this.col == 3
+this.row one of { 2, 2829 }
+this.col one of { 3, 4 }
 return == true
-orig(this) has only one value
-orig(o) has only one value
 orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board$Position.class
 ===========================================================================
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT654;condition="return == true"
@@ -85,6 +80,9 @@ return == false
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT655;condition="not(return == true)"
 ===========================================================================
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT657
+(return == true)  ==>  (this.col one of { 3, 4 })
+(return == true)  ==>  (this.row one of { 2, 2829 })
+this.row >= 2
 orig(o) != null
 orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board$Position.class
 ===========================================================================
@@ -95,13 +93,17 @@ ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT657;condition
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT
 this.row == orig(this.row)
 this.col == orig(this.col)
-(return == true)  ==>  (orig(o) != null)
 (return == true)  ==>  (orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board$Position.class)
+(return == true)  ==>  (this.col one of { 3, 4 })
+(return == true)  ==>  (this.row != this.col)
+(return == true)  ==>  (this.row one of { 2, 2829 })
 ===========================================================================
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT;condition="return == true"
+this.row one of { 2, 2829 }
+this.col one of { 3, 4 }
 return == true
-orig(o) != null
 orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board$Position.class
+this.row != this.col
 ===========================================================================
 ar.edu.unrc.game2048.Board$Position.equals(java.lang.Object):::EXIT;condition="not(return == true)"
 return == false
@@ -127,7 +129,6 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == false
 ===========================================================================
 ar.edu.unrc.game2048.Board:::OBJECT
 this.size == size(this.grid[])
-this.size >= 1
 this.grid != null
 this.grid.getClass().getName() == ar.edu.unrc.game2048.Cell[][].class
 this.grid[] elements != null
@@ -195,10 +196,12 @@ this.score == 0
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != orig(seed)
 ar.edu.unrc.game2048.Board.WINNING_VALUE > orig(seed)
 ar.edu.unrc.game2048.Board.MAX_SIZE != orig(seed)
+this.score <= orig(seed)
 this.score <= size(this.grid[])-1
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(seed)
 ===========================================================================
 ar.edu.unrc.game2048.Board.addRandomTile():::ENTER
+this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.addRandomTile():::EXIT507
 this.score == size(this.grid[])-1
@@ -238,6 +241,7 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Boar
 (return == false)  ==>  (this.grid[this.size-1] == this.grid[this.score])
 (return == false)  ==>  (this.score == size(this.grid[])-1)
 (return == false)  ==>  (this.size == 1)
+this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.addRandomTile():::EXIT;condition="return == true"
 return == true
@@ -255,6 +259,7 @@ this.grid[] elements == this.grid[this.score]
 ===========================================================================
 ar.edu.unrc.game2048.Board.collapseLine(java.util.List):::ENTER
 this.size == size(line[])
+this.size one of { 1, 4, 16 }
 line != null
 line[] elements != null
 line[].getClass().getName() elements == ar.edu.unrc.game2048.Cell.class
@@ -275,12 +280,14 @@ this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 line[] == orig(line[])
 return.getClass().getName() == orig(line.getClass().getName())
+this.size one of { 1, 4, 16 }
 line[] elements != null
 line[].getClass().getName() elements == ar.edu.unrc.game2048.Cell.class
 return != null
 return[] elements != null
 return.getClass().getName() == java.util.ArrayList.class
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(line[])-1
+this.score % this.size == 0
 orig(this.score) % this.size == 0
 this.grid.getClass().getName() != return.getClass().getName()
 this.score >= orig(this.score)
@@ -294,32 +301,24 @@ ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(this.size)
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(size(this.grid[]))
 orig(this) == orig(o)
-this.grid has only one value
-this.grid[] contains no nulls and has only one value, of length 4
 this.score == 0
-this.random has only one value
 return == true
-orig(this) has only one value
-orig(o) has only one value
 orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board.class
-this.grid[ar.edu.unrc.game2048.Board.DEFAULT_SIZE-1] has only one value
-this.grid[this.score] has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT580;condition="return == true"
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT581
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(this.size)
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(size(this.grid[]))
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
+this.size one of { 1, 4 }
 this.score one of { 0, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.score
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.score
+this.size >= this.score
 this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
-this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT581;condition="not(return == true)"
 ===========================================================================
@@ -338,6 +337,8 @@ orig(o.getClass().getName()) == ar.edu.unrc.game2048.Board.class
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT583;condition="return == true"
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT583;condition="not(return == true)"
+this.size one of { 2, 4, 16 }
+this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT
 this.size == orig(this.size)
@@ -350,8 +351,7 @@ this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1)
-(return == false)  ==>  (this.score != size(this.grid[])-1)
-(return == false)  ==>  (this.size one of { 2, 4, 16 })
+(return == false)  ==>  (this.size is a power of 2)
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= size(this.grid[])-1)
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == true)  ==>  (orig(o) != null)
@@ -371,14 +371,14 @@ this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.equals(java.lang.Object):::EXIT;condition="not(return == true)"
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
-this.size one of { 2, 4, 16 }
+this.size is a power of 2
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
-this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.finalizeMove(ar.edu.unrc.game2048.Board):::ENTER
 this.size == previous.size
 this.size == size(previous.grid[])
 this.grid.getClass().getName() == previous.grid.getClass().getName()
+this.size one of { 1, 4, 16 }
 previous != null
 previous.grid != null
 previous.grid[] elements != null
@@ -386,6 +386,7 @@ previous.score >= 0
 previous.random != null
 previous.score % ar.edu.unrc.game2048.Board.DEFAULT_SIZE == 0
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 previous.score % this.size == 0
 this.score >= previous.score
 ar.edu.unrc.game2048.Board.DEFAULT_SEED != previous.score
@@ -412,25 +413,28 @@ previous.random == orig(previous.random)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
-(return == false)  ==>  (this.score % this.size == 0)
 (return == false)  ==>  (this.score == previous.score)
 (return == false)  ==>  (this.size one of { 1, 4 })
+(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
 (return == true)  ==>  (previous.score != size(this.grid[])-1)
 (return == true)  ==>  (this.score != size(this.grid[])-1)
-(return == true)  ==>  (this.size one of { 3, 4, 16 })
+(return == true)  ==>  (this.size one of { 4, 16 })
+this.size one of { 1, 4, 16 }
 previous.grid != null
 previous.grid[] elements != null
 previous.score >= 0
 previous.random != null
 previous.score % ar.edu.unrc.game2048.Board.DEFAULT_SIZE == 0
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 previous.score % this.size == 0
 this.score >= previous.score
 ar.edu.unrc.game2048.Board.DEFAULT_SEED != previous.score
 ===========================================================================
 ar.edu.unrc.game2048.Board.finalizeMove(ar.edu.unrc.game2048.Board):::EXIT;condition="return == true"
-this.size one of { 3, 4, 16 }
+this.size one of { 4, 16 }
 return == true
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 this.score != size(this.grid[])-1
 previous.score != size(this.grid[])-1
 ===========================================================================
@@ -441,7 +445,6 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 1, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
-this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.fromString(java.lang.String):::ENTER
 s != null
@@ -459,20 +462,16 @@ return.score == 0
 return.random != null
 ===========================================================================
 ar.edu.unrc.game2048.Board.getCell(int, int):::ENTER
-this.size one of { 3, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
 row >= 0
 col >= 0
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE > row
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE > col
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.WINNING_VALUE > row
 ar.edu.unrc.game2048.Board.WINNING_VALUE > col
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE != this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE > row
 ar.edu.unrc.game2048.Board.MAX_SIZE > col
-this.score % this.size == 0
 this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 this.score != size(this.grid[])-1
@@ -484,27 +483,22 @@ row <= size(this.grid[])-1
 col <= size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.getCell(int, int):::EXIT
-this.size == orig(this.size)
-this.size == orig(size(this.grid[]))
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
 this.grid == orig(this.grid)
 this.grid.getClass().getName() == orig(this.grid.getClass().getName())
 this.grid[] == orig(this.grid[])
 this.score == orig(this.score)
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
-this.size one of { 3, 4 }
 return != null
 return.value >= 0
 ar.edu.unrc.game2048.Cell.EMPTY != null
 ar.edu.unrc.game2048.Cell.EMPTY.value == 0
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.WINNING_VALUE != return.value
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE != this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE != return.value
-this.score % this.size == 0
-this.size < ar.edu.unrc.game2048.Cell.MAX_VALUE
 this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 this.score < ar.edu.unrc.game2048.Cell.MAX_VALUE
@@ -514,11 +508,11 @@ ar.edu.unrc.game2048.Board.DEFAULT_SEED != return.value
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE != return.value
 return.value <= ar.edu.unrc.game2048.Cell.MAX_VALUE
 return.value >= ar.edu.unrc.game2048.Cell.EMPTY.value
+return.value != size(this.grid[])-1
 ar.edu.unrc.game2048.Cell.MAX_VALUE > orig(row)
 ar.edu.unrc.game2048.Cell.MAX_VALUE > orig(col)
 ar.edu.unrc.game2048.Cell.EMPTY.value <= orig(row)
 ar.edu.unrc.game2048.Cell.EMPTY.value <= orig(col)
-ar.edu.unrc.game2048.Cell.EMPTY.value < size(this.grid[])-1
 orig(row) <= size(this.grid[])-1
 orig(col) <= size(this.grid[])-1
 ===========================================================================
@@ -543,6 +537,7 @@ this.grid.getClass().getName() != return.getClass().getName()
 ===========================================================================
 ar.edu.unrc.game2048.Board.getScore():::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ===========================================================================
 ar.edu.unrc.game2048.Board.getScore():::EXIT
@@ -558,11 +553,12 @@ return == orig(this.score)
 return >= 0
 return % ar.edu.unrc.game2048.Board.DEFAULT_SIZE == 0
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+return % this.size == 0
 ar.edu.unrc.game2048.Board.DEFAULT_SEED != return
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE != return
 ===========================================================================
 ar.edu.unrc.game2048.Board.getSize():::ENTER
-this.score one of { 0, 4, 16 }
+this.size is a power of 2
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE >= this.score
@@ -581,7 +577,7 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Boar
 return == orig(this.size)
 return == size(this.grid[])
 return == orig(size(this.grid[]))
-this.score one of { 0, 4, 16 }
+return is a power of 2
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.WINNING_VALUE > return
@@ -595,6 +591,7 @@ ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > return
 ===========================================================================
 ar.edu.unrc.game2048.Board.hasEmptyCells():::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.hasEmptyCells():::EXIT
@@ -608,14 +605,16 @@ this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == false)  ==>  (this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE)
 (return == false)  ==>  (this.size one of { 1, 2, 4 })
 (return == true)  ==>  (this.score != size(this.grid[])-1)
+(return == true)  ==>  (this.size one of { 2, 4, 10 })
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.hasEmptyCells():::EXIT;condition="return == true"
+this.size one of { 2, 4, 10 }
 return == true
 this.score != size(this.grid[])-1
 ===========================================================================
@@ -623,21 +622,11 @@ ar.edu.unrc.game2048.Board.hasEmptyCells():::EXIT;condition="not(return == true)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 1, 2, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ===========================================================================
 ar.edu.unrc.game2048.Board.hashCode():::ENTER
-this.size one of { 1, 2, 4 }
-this.score one of { 0, 4 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.score
-ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.score
-this.score % this.size == 0
-this.size >= this.score
-this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
-this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
+this.size one of { 2, 4 }
+this.score == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.hashCode():::EXIT
 this.size == orig(this.size)
@@ -648,25 +637,9 @@ this.grid[] == orig(this.grid[])
 this.score == orig(this.score)
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
-this.size one of { 1, 2, 4 }
-this.score one of { 0, 4 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.score
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != return
-ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
-ar.edu.unrc.game2048.Board.WINNING_VALUE != return
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE != return
-this.score % this.size == 0
-this.size >= this.score
-this.size != return
-this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
-this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
-this.score != return
-ar.edu.unrc.game2048.Board.DEFAULT_SEED != return
-ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE != return
-return != size(this.grid[])-1
+this.size one of { 2, 4 }
+this.score == 0
+return one of { 2000864, 2058462, 1043328318 }
 ===========================================================================
 ar.edu.unrc.game2048.Board.initializeEmpty():::ENTER
 this.score == 0
@@ -736,10 +709,12 @@ this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT322
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
+this.size one of { 2, 4, 10 }
 this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT322;condition="not(return == true)"
@@ -748,7 +723,6 @@ ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT331
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 2, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 this.score != size(this.grid[])-1
 ===========================================================================
@@ -758,7 +732,6 @@ ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT335
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 2, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 this.score != size(this.grid[])-1
 ===========================================================================
@@ -769,7 +742,6 @@ this.size one of { 1, 2, 4 }
 return == true
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE != this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT339;condition="return == true"
@@ -785,12 +757,13 @@ this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
 (return == false)  ==>  (this.score != size(this.grid[])-1)
+(return == false)  ==>  (this.size one of { 2, 4, 10 })
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
-(return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.WINNING_VALUE != this.score)
 (return == true)  ==>  (this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE)
 (return == true)  ==>  (this.size one of { 1, 2, 4 })
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT;condition="return == true"
@@ -798,11 +771,11 @@ this.size one of { 1, 2, 4 }
 return == true
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE != this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ===========================================================================
 ar.edu.unrc.game2048.Board.isLosingBoard():::EXIT;condition="not(return == true)"
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
+this.size one of { 2, 4, 10 }
 this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.isWinningBoard():::ENTER
@@ -857,6 +830,7 @@ this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ar.edu.unrc.game2048.Board.line(ar.edu.unrc.game2048.Board$Direction, int):::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])
 ar.edu.unrc.game2048.Board$Direction.RIGHT == ar.edu.unrc.game2048.Board$Direction.$VALUES[ar.edu.unrc.game2048.Board.DEFAULT_SIZE-1]
+this.size one of { 1, 4, 16 }
 direction != null
 ar.edu.unrc.game2048.Board$Direction.UP != null
 ar.edu.unrc.game2048.Board$Direction.DOWN != null
@@ -867,10 +841,12 @@ ar.edu.unrc.game2048.Board$Direction.$VALUES[] elements != null
 ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() == [ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction]
 ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() elements == ar.edu.unrc.game2048.Board.Direction.class
 index >= 0
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE != index
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > index
 ar.edu.unrc.game2048.Board.MAX_SIZE > index
 this.score % this.size == 0
+this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 this.grid.getClass().getName() != ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName()
 this.score != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 ar.edu.unrc.game2048.Board.DEFAULT_SEED > index
@@ -901,6 +877,7 @@ ar.edu.unrc.game2048.Board$Direction.RIGHT == orig(ar.edu.unrc.game2048.Board$Di
 ar.edu.unrc.game2048.Board$Direction.$VALUES == orig(ar.edu.unrc.game2048.Board$Direction.$VALUES)
 ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName() == orig(ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName())
 ar.edu.unrc.game2048.Board$Direction.$VALUES[] == orig(ar.edu.unrc.game2048.Board$Direction.$VALUES[])
+this.size one of { 1, 4, 16 }
 ar.edu.unrc.game2048.Board$Direction.UP != null
 ar.edu.unrc.game2048.Board$Direction.DOWN != null
 ar.edu.unrc.game2048.Board$Direction.LEFT != null
@@ -915,6 +892,7 @@ return[].getClass().getName() elements == ar.edu.unrc.game2048.Board.Position.cl
 return.getClass().getName() == java.util.ArrayList.class
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(return[])-1
 this.score % this.size == 0
+this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 this.grid.getClass().getName() != ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName()
 this.grid.getClass().getName() != return.getClass().getName()
 this.score != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
@@ -928,6 +906,7 @@ orig(index) <= size(return[])-1
 ar.edu.unrc.game2048.Board.move(ar.edu.unrc.game2048.Board$Direction):::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])
 ar.edu.unrc.game2048.Board$Direction.RIGHT == ar.edu.unrc.game2048.Board$Direction.$VALUES[ar.edu.unrc.game2048.Board.DEFAULT_SIZE-1]
+this.size one of { 1, 4, 16 }
 direction != null
 ar.edu.unrc.game2048.Board$Direction.UP != null
 ar.edu.unrc.game2048.Board$Direction.DOWN != null
@@ -939,6 +918,7 @@ ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() == [ar.edu.u
 ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() elements == ar.edu.unrc.game2048.Board.Direction.class
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 this.score % this.size == 0
+this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 this.grid.getClass().getName() != ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName()
 this.score != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 direction in ar.edu.unrc.game2048.Board$Direction.$VALUES[]
@@ -968,14 +948,14 @@ ar.edu.unrc.game2048.Board$Direction.$VALUES[] == orig(ar.edu.unrc.game2048.Boar
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == false)  ==>  (size(this.grid[])-1 <= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1)
-(return == false)  ==>  (this.score % this.size == 0)
 (return == false)  ==>  (this.score == orig(this.score))
-(return == false)  ==>  (this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1)
 (return == false)  ==>  (this.size one of { 1, 4 })
+(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
 (return == true)  ==>  (orig(this.score) != size(this.grid[])-1)
+(return == true)  ==>  (size(this.grid[])-1 >= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1)
 (return == true)  ==>  (this.score != size(this.grid[])-1)
-(return == true)  ==>  (this.size >= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1)
-(return == true)  ==>  (this.size one of { 3, 4, 16 })
+(return == true)  ==>  (this.size one of { 4, 16 })
+this.size one of { 1, 4, 16 }
 ar.edu.unrc.game2048.Board$Direction.UP != null
 ar.edu.unrc.game2048.Board$Direction.DOWN != null
 ar.edu.unrc.game2048.Board$Direction.LEFT != null
@@ -985,7 +965,9 @@ ar.edu.unrc.game2048.Board$Direction.$VALUES[] elements != null
 ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() == [ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction, ar.edu.unrc.game2048.Board.Direction]
 ar.edu.unrc.game2048.Board$Direction.$VALUES[].getClass().getName() elements == ar.edu.unrc.game2048.Board.Direction.class
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 orig(this.score) % this.size == 0
+this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 this.grid.getClass().getName() != ar.edu.unrc.game2048.Board$Direction.$VALUES.getClass().getName()
 this.score >= orig(this.score)
 this.score != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
@@ -996,11 +978,12 @@ orig(direction) in ar.edu.unrc.game2048.Board$Direction.$VALUES[]
 orig(this.score) != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.move(ar.edu.unrc.game2048.Board$Direction):::EXIT;condition="return == true"
-this.size one of { 3, 4, 16 }
+this.size one of { 4, 16 }
 return == true
-this.size >= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 this.score != size(this.grid[])-1
 orig(this.score) != size(this.grid[])-1
+size(this.grid[])-1 >= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.move(ar.edu.unrc.game2048.Board$Direction):::EXIT;condition="not(return == true)"
 this.score == orig(this.score)
@@ -1008,14 +991,13 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 1, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
-this.score % this.size == 0
-this.size != size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 size(this.grid[])-1 <= size(ar.edu.unrc.game2048.Board$Direction.$VALUES[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveDown():::ENTER
-this.size one of { 1, 4, 16 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.size one of { 1, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE >= this.score
 this.score % this.size == 0
 this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
@@ -1034,16 +1016,16 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Boar
 (return == false)  ==>  (this.score == orig(this.score))
 (return == false)  ==>  (this.score one of { 0, 16 })
 (return == false)  ==>  (this.size one of { 1, 4 })
-(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
+(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size)
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > orig(this.score))
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.score)
 (return == true)  ==>  (orig(this.score) != size(this.grid[])-1)
 (return == true)  ==>  (orig(this.score) one of { 0, 4, 8 })
 (return == true)  ==>  (this.score != size(this.grid[])-1)
-(return == true)  ==>  (this.size one of { 4, 16 })
-this.size one of { 1, 4, 16 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.size one of { 1, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE >= this.score
 this.score % this.size == 0
 orig(this.score) % this.size == 0
@@ -1054,10 +1036,12 @@ ar.edu.unrc.game2048.Board.DEFAULT_SEED > orig(this.score)
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(this.score)
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveDown():::EXIT;condition="return == true"
-this.size one of { 4, 16 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(this.size)
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(size(this.grid[]))
 return == true
 orig(this.score) one of { 0, 4, 8 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE > orig(this.score)
 this.score != size(this.grid[])-1
@@ -1066,15 +1050,16 @@ orig(this.score) != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.moveDown():::EXIT;condition="not(return == true)"
 this.score == orig(this.score)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
-this.size one of { 1, 4 }
 this.score one of { 0, 16 }
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveLeft():::ENTER
-this.size one of { 1, 4, 16 }
+this.size one of { 4, 16 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 this.score % this.size == 0
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
+this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveLeft():::EXIT
 this.size == orig(this.size)
@@ -1085,47 +1070,41 @@ this.grid[] == orig(this.grid[])
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
+(return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE != orig(this.score))
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE != this.score)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score)
-(return == false)  ==>  (orig(this.score) one of { 0, 4, 192 })
 (return == false)  ==>  (this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE)
 (return == false)  ==>  (this.score == orig(this.score))
-(return == false)  ==>  (this.score one of { 0, 4, 192 })
-(return == false)  ==>  (this.size one of { 1, 4 })
-(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
-(return == true)  ==>  (orig(this.score) != size(this.grid[])-1)
-(return == true)  ==>  (this.score != size(this.grid[])-1)
 (return == true)  ==>  (this.size one of { 4, 16 })
-this.size one of { 1, 4, 16 }
+this.size one of { 4, 16 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 this.score % this.size == 0
 orig(this.score) % this.size == 0
 this.score != ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 this.score >= orig(this.score)
-ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(this.score)
-===========================================================================
-ar.edu.unrc.game2048.Board.moveLeft():::EXIT;condition="return == true"
-this.size one of { 4, 16 }
-return == true
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 this.score != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(this.score)
 orig(this.score) != size(this.grid[])-1
 ===========================================================================
+ar.edu.unrc.game2048.Board.moveLeft():::EXIT;condition="return == true"
+return == true
+===========================================================================
 ar.edu.unrc.game2048.Board.moveLeft():::EXIT;condition="not(return == true)"
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.size
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(this.size)
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == size(this.grid[])
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE == orig(size(this.grid[]))
 this.score == orig(this.score)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
-this.size one of { 1, 4 }
-this.score one of { 0, 4, 192 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 ar.edu.unrc.game2048.Board.MAX_SIZE != this.score
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveRight():::ENTER
+this.size one of { 1, 4, 16 }
 this.score one of { 0, 4, 16 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
@@ -1143,16 +1122,11 @@ this.grid[] == orig(this.grid[])
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
 (return == false)  ==>  (ar.edu.unrc.game2048.Board.$assertionsDisabled == return)
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE != orig(this.score))
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE != this.score)
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size)
-(return == false)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.size)
 (return == false)  ==>  (orig(this.score) one of { 0, 16 })
 (return == false)  ==>  (this.score == orig(this.score))
 (return == false)  ==>  (this.score one of { 0, 16 })
-(return == false)  ==>  (this.size != orig(this.score))
-(return == false)  ==>  (this.size != this.score)
 (return == false)  ==>  (this.size one of { 1, 4 })
+(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= orig(this.score))
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > orig(this.score))
 (return == true)  ==>  (ar.edu.unrc.game2048.Board.MAX_SIZE > this.score)
@@ -1160,10 +1134,12 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Boar
 (return == true)  ==>  (orig(this.score) one of { 0, 4 })
 (return == true)  ==>  (this.score != size(this.grid[])-1)
 (return == true)  ==>  (this.size >= orig(this.score))
-(return == true)  ==>  (this.size one of { 3, 4, 16 })
+(return == true)  ==>  (this.size one of { 4, 16 })
+this.size one of { 1, 4, 16 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE >= this.score
+this.score % this.size == 0
 orig(this.score) % this.size == 0
 this.score < ar.edu.unrc.game2048.Board.DEFAULT_SEED
 this.score < ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE
@@ -1172,9 +1148,10 @@ ar.edu.unrc.game2048.Board.DEFAULT_SEED > orig(this.score)
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(this.score)
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveRight():::EXIT;condition="return == true"
-this.size one of { 3, 4, 16 }
+this.size one of { 4, 16 }
 return == true
 orig(this.score) one of { 0, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= orig(this.score)
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE > orig(this.score)
@@ -1187,10 +1164,6 @@ this.score == orig(this.score)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == return
 this.size one of { 1, 4 }
 this.score one of { 0, 16 }
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != this.score
-ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
-this.size != this.score
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveUp():::ENTER
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
@@ -1216,8 +1189,10 @@ ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Boar
 (return == false)  ==>  (this.score == orig(this.score))
 (return == false)  ==>  (this.score one of { 0, 4, 192 })
 (return == false)  ==>  (this.size one of { 1, 4 })
+(return == true)  ==>  (ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size)
 (return == true)  ==>  (orig(this.score) != size(this.grid[])-1)
 (return == true)  ==>  (this.score != size(this.grid[])-1)
+(return == true)  ==>  (this.size one of { 4, 10, 16 })
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 orig(this.score) % this.size == 0
@@ -1226,7 +1201,9 @@ this.score >= orig(this.score)
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE > orig(this.score)
 ===========================================================================
 ar.edu.unrc.game2048.Board.moveUp():::EXIT;condition="return == true"
+this.size one of { 4, 10, 16 }
 return == true
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE <= this.size
 this.score != size(this.grid[])-1
 orig(this.score) != size(this.grid[])-1
 ===========================================================================
@@ -1251,7 +1228,9 @@ ar.edu.unrc.game2048.Board.DEFAULT_SEED != return
 ar.edu.unrc.game2048.Board.MAX_INITIAL_TILE >= return
 ===========================================================================
 ar.edu.unrc.game2048.Board.repOk():::ENTER
+this.size is a power of 2
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.repOk():::EXIT566
 ===========================================================================
@@ -1266,8 +1245,10 @@ this.grid[] == orig(this.grid[])
 this.score == orig(this.score)
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
+this.size is a power of 2
 return == true
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.score % this.size == 0
 ===========================================================================
 ar.edu.unrc.game2048.Board.repOk():::EXIT;condition="return == true"
 ===========================================================================
@@ -1356,9 +1337,11 @@ orig(row) <= size(this.grid[])-1
 orig(col) <= size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.toString():::ENTER
-this.size is a power of 2
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+this.size one of { 2, 4 }
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
+this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.toString():::EXIT
 this.size == orig(this.size)
@@ -1369,13 +1352,15 @@ this.grid[] == orig(this.grid[])
 this.score == orig(this.score)
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
-this.size is a power of 2
+this.size one of { 2, 4 }
 return != null
-ar.edu.unrc.game2048.Board.DEFAULT_SIZE != size(this.grid[])-1
+ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
+ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
 this.score % this.size == 0
+this.score != size(this.grid[])-1
 ===========================================================================
 ar.edu.unrc.game2048.Board.validatePosition(int, int):::ENTER
-this.size one of { 2, 3, 4 }
+this.size one of { 2, 4 }
 row >= 0
 col >= 0
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
@@ -1408,7 +1393,7 @@ this.grid[] == orig(this.grid[])
 this.score == orig(this.score)
 this.random == orig(this.random)
 ar.edu.unrc.game2048.Board.$assertionsDisabled == orig(ar.edu.unrc.game2048.Board.$assertionsDisabled)
-this.size one of { 2, 3, 4 }
+this.size one of { 2, 4 }
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE >= this.size
 ar.edu.unrc.game2048.Board.WINNING_VALUE > this.score
 ar.edu.unrc.game2048.Board.MAX_SIZE > this.size
@@ -1763,6 +1748,11 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringLoadsCellsRowByRow():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsAMissingClosingBracket():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsAMissingClosingBracket():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsFewerThan16Values():::ENTER
 this has only one value
 ===========================================================================
@@ -1783,10 +1773,20 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsNonNumericValues():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsNull():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsNull():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsOne():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsOne():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsTilesAboveTheInitialLimit():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsTilesAboveTheInitialLimit():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsTilesWhoseMergeOverflows():::ENTER
 this has only one value
@@ -1802,6 +1802,11 @@ ar.edu.unrc.game2048.BoardTest.fromStringRejectsTrailingComma():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.fromStringRejectsTrailingComma():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsValuesThatAreNotPowersOfTwo():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.BoardTest.fromStringRejectsValuesThatAreNotPowersOfTwo():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.BoardTest.getCellAtColEqualToSize():::ENTER
 this has only one value
@@ -2002,10 +2007,45 @@ ar.edu.unrc.game2048.Board_ESTest:::OBJECT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.Board_ESTest():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test00():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test00():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test01():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test01():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test02():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test02():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test03():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test03():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test04():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test04():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test05():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test05():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test06():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test06():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test07():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test07():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test08():::ENTER
 this has only one value
@@ -2027,6 +2067,11 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test11():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test12():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test12():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test13():::ENTER
 this has only one value
 ===========================================================================
@@ -2042,20 +2087,40 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test15():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test16():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test16():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test17():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test17():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test18():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test18():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test19():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test19():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test20():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test20():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test21():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test21():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test22():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test22():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test23():::ENTER
 this has only one value
@@ -2087,6 +2152,11 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test28():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test29():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test29():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test30():::ENTER
 this has only one value
 ===========================================================================
@@ -2096,6 +2166,11 @@ ar.edu.unrc.game2048.Board_ESTest.test31():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test31():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test32():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test32():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test33():::ENTER
 this has only one value
@@ -2107,10 +2182,20 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test34():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test35():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test35():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test36():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test36():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test37():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test37():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test38():::ENTER
 this has only one value
@@ -2121,6 +2206,21 @@ ar.edu.unrc.game2048.Board_ESTest.test39():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test39():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test40():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test40():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test41():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test41():::EXIT
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test42():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test42():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test43():::ENTER
 this has only one value
@@ -2162,6 +2262,11 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test50():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test51():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test51():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test52():::ENTER
 this has only one value
 ===========================================================================
@@ -2172,50 +2277,15 @@ this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test53():::EXIT
 ===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test54():::ENTER
+this has only one value
+===========================================================================
+ar.edu.unrc.game2048.Board_ESTest.test54():::EXIT
+===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test55():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Board_ESTest.test55():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test57():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test57():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test58():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test58():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test59():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test59():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test60():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test60():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test61():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test61():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test62():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test62():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test64():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test64():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test65():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Board_ESTest.test65():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.Cell:::CLASS
 ar.edu.unrc.game2048.Cell.EMPTY != null
@@ -2679,11 +2749,6 @@ ar.edu.unrc.game2048.Cell_ESTest.test22():::ENTER
 this has only one value
 ===========================================================================
 ar.edu.unrc.game2048.Cell_ESTest.test22():::EXIT
-===========================================================================
-ar.edu.unrc.game2048.Cell_ESTest.test23():::ENTER
-this has only one value
-===========================================================================
-ar.edu.unrc.game2048.Cell_ESTest.test23():::EXIT
 ===========================================================================
 ar.edu.unrc.game2048.MainCLI:::OBJECT
 ar.edu.unrc.game2048.Board.DEFAULT_SIZE == this.board.size

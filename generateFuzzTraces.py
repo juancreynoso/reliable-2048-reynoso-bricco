@@ -22,7 +22,7 @@ SEED = 42
 MIN_MOVES, MAX_MOVES = 50, 1000
 
 CHICORY = [
-    "java", "-cp", "lib/daikon.jar:target/classes", "daikon.Chicory",
+    "java", "-cp", os.environ.get("DAIKON_JAR", "lib/daikon.jar") + ":target/classes", "daikon.Chicory",
     "--ppt-select-pattern=ar.edu.unrc.game2048.Board|ar.edu.unrc.game2048.Cell",
 ]
 
