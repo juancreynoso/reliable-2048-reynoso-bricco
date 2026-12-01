@@ -28,7 +28,9 @@ Note that:
 - They are not directly comparable to the Phase 2 figures in `TESTING-RESULTS.md` (Board 94%, Cell 100%). Those were measured before `repOK()` existed, so the classes now have more mutable code: 175 mutants on `Board` instead of 155, and 35 on `Cell` instead of 23.
 - The whole drop in the manual column is `repOK()`: 21 of `Board`'s mutants and 8 of `Cell`'s come back as `NO_COVERAGE`, because no hand-written test ever calls `repOk()`. The generated suites call it constantly — 3,534 references across Randoop's `Cell` suite, 26 across EvoSuite's. That's why EvoSuite edges past the manual suite on `Board` despite being clearly behind it in branch coverage.
 
-Randoop's `Board` score isn't reported because we excluded that suite in `pom.xml`: its non-determinism (Phase 3.1) broke the build.
+Randoop's `Board` score isn't in the table above because, when it was measured, that suite was excluded in `pom.xml`: its non-determinism (Phase 3.1) broke the build. That exclusion no longer exists: once `Board` got a seeded `Random` (Phase 3.3 of `TESTING-RESULTS.md`), the Randoop suite of `Board` was regenerated and is part of the build and of PIT.
+
+**Re-measured on the final code (2026-12-01)**, with the same method (`-DtargetTests=<technique's test classes>`; `Board` has 192 mutants and `Cell` 39 now): Manual `Board` 92% (177/192), `Cell` 95% (37/39); Randoop `Board` 54% (104/192), `Cell` 72% (28/39). EvoSuite could not be re-measured: PIT ended every mutant in `RUN_ERROR` with its tests. The full set of figures is in the last section of `TESTING-RESULTS.md`.
 
 ### EvoSuite vs. Randoop comparison
 
