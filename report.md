@@ -48,7 +48,7 @@ Each technique measured on its own, on the final code. Mutation = detected / all
 | Tile overflow: 2^30 + 2^30 crashes, leaving `move()` half applied | two `Cell(2^30)` in a row, move left | Grammar fuzzer (A5) | `Cell.MAX_VALUE` tiles do not merge | `largestCellsCannotMerge`, `largestTilesDoNotMerge...` |
 | Score overflows to a negative `int` | four 2^29 tiles in a row, move left | `assert repOk()` (A5) | `score` is a `long` | `scoreDoesNotOverflow` |
 | `new Board(131072)` never finishes | `new Board(131072)` | Randoop, EvoSuite | `Board.MAX_SIZE = 16` | `boardLargerThanMaxSizeIsRejected` |
-| Crash when the input ends without `q` | empty input | Fuzzing by time | End of input quits | `theGameEndsNormallyWhenTheInputEndsWithoutQ` |
+| Crash when the input ends without `q` | empty input | Fuzzing with many games | End of input quits | `theGameEndsNormallyWhenTheInputEndsWithoutQ` |
 | `isWinningBoard()` false with 4096 | `[4096,0,...,0]` | Fuzzing with the model, manual test | A tile `>= 2048` wins | `aBoardWithATileAbove2048IsStillWinning` |
 | Win message repeated every turn | `[1024,1024,0,...]`, keys `a d a d` | Fuzzing with the model, manual test | Shown once | `theWinMessageIsShownOnlyOnce` |
 | Tiles of 6+ digits break the grid | `[131072,2,0,...]` | Fuzzing with the model, manual test | Columns as wide as the largest tile | `theRowsOfThePrintedBoard...WithLargeTiles` |
@@ -63,8 +63,8 @@ Each technique measured on its own, on the final code. Mutation = detected / all
 ./mvn8 clean test jacoco:report -Dtest='BoardTest,CellTest,MainCLITest'           # coverage of one technique
 ./mvn8 pitest:mutationCoverage -DtargetTests=ar.edu.unrc.game2048.BoardTest,...   # mutation of one technique
 ./runRandoop.sh ; ./runEvosuite.sh        # regenerate the generated suites (fixed seed)
-./runDaikon.sh                            # Daikon with every source, 1000 games (~14 min, Java 11+)
-python3 fuzzer.py --minutes 10            # fuzzing with the game model
+./runDaikon.sh                            # Daikon with every source, 1000 games of 2x2 to 8x8 (~30 min, Java 11+)
+python3 fuzzer.py --games 10000           # fuzzing with the game model, boards of 1x1 to 16x16 (~11 min)
 python3 boardFuzzer.py 5000 ; python3 boardMutator.py 10000                       # A5, Exercise 1
 python3 -m unittest oasis/test_oasis.py   # A5, Exercise 2 without an LLM
 ```
@@ -251,7 +251,7 @@ More data only removes what the new source varies: the fuzzer varies the score, 
 
 ## Final run: every source together
 
-`runDaikon.sh` traces the manual tests (119), Randoop (1,079), EvoSuite (79) and **1,000 fuzzed games**, and runs **one** inference (`daikon-output-all.txt`; ~14 min, ~360 MB of traces, not in git).
+`runDaikon.sh` traces the manual tests (119), Randoop (1,079), EvoSuite (79) and **1,000 fuzzed games**, half of them from 4×4 grammar boards and half on boards of **2×2 to 8×8** (`MainCLI -Dsize=N`), and runs **one** inference (`daikon-output-all.txt`; ~30 min, ~1.7 GB of traces, not in git). Larger fuzzed boards would make the traces too big, because Chicory records the whole grid on every call; boards up to 16×16 still reach the trace through the generated tests.
 
 | Point | Invariant | Class |
 |---|---|---|
@@ -260,12 +260,13 @@ More data only removes what the new source varies: the fuzzer varies the score, 
 | `Cell.canMergeWith` EXIT | `return ==>` equal values, `>= 2`, `< MAX_VALUE` | Weak (one direction) |
 | `Board` OBJECT | `size == size(grid[])`, `size <= MAX_SIZE`, `score >= 0`, `random != null`, `score % 4 == 0` | Useful (`repOk()`) |
 | `move` / `collapseLine` EXIT | `score >= orig(score)` | Useful |
-| `Board` OBJECT | `WINNING_VALUE > size`, `size < DEFAULT_SEED` | Spurious |
-| `move` ENTER | `score % size == 0` | Spurious |
-| `setCell` ENTER | `size one of {2, 4, 16}`, `score one of {0, 4}` | Spurious (few calls) |
+| `Board` OBJECT | `WINNING_VALUE > size`, `size < DEFAULT_SEED` | Spurious: comparisons with unrelated constants (true only because `MAX_SIZE` is 16) |
+| `isLosingBoard` EXIT | `return == false ==> size >= 2` | Correct (a 1×1 board is always lost) |
+| `addRandomTile` EXIT | `return == false ==> size < DEFAULT_SIZE` | Spurious: only small boards were seen full |
+| `setCell` ENTER | `size one of {2, 4, 16}`, `score one of {0, 4}` | Spurious: only the tests call `setCell` |
 | `Cell` OBJECT | 0 or a power of two `>= 2` | Not inferred |
 
-Each source alone is biased (few sizes, odd boards, always 4×4); together they removed `size one of {2, 4, 5}` and the over-fitted `value ∈ {2, 4, 2048}` of `equals`. What is still spurious belongs to methods that few executions reach.
+Each source alone is biased (few sizes, odd boards, always 4×4); together they removed `size one of {2, 4, 5}` and the over-fitted `value ∈ {2, 4, 2048}` of `equals`. **Fuzzed games on boards other than 4×4** removed the spurious invariants about the size: `move` ENTER `score % size == 0` and `isLosingBoard` `return == true ==> size one of {1, 2, 4}` are gone, and `addRandomTile` `return == false ==> size == 1` became weaker. What is still spurious belongs to methods that few executions reach (`setCell` is only called by the tests).
 
 ---
 
@@ -316,7 +317,7 @@ Given a Java method and an assertion, the tool helps decide whether the assertio
 | EvoSuite found no bugs | `-Dcheck_contracts=true` | The NPE with `null` (3 cases) |
 | Daikon should get every tool's tests | `runDaikon.sh`: four sources, 1,000 games, one run | Classified table above |
 | Which generated tests are good or bad | Statistics and examples | Below |
-| 40 fuzzed games are too few | `fuzzer.py` by time, with a game model as oracle | 4 bugs; final run 20,112 games, 0 failures |
+| 40 fuzzed games are too few | `fuzzer.py` with many games, boards of every size and a game model as oracle | 4 bugs; final run 10,000 games on boards of 1×1 to 16×16, 0 failures |
 
 ## Stronger `repOk()`
 
@@ -324,7 +325,9 @@ Given a Java method and an assertion, the tool helps decide whether the assertio
 
 ## Fuzzing with a game model
 
-Each game starts from a random or a grammar board and gets 50–2000 keys (moves, uppercase, invalid keys, 40% without a final `q`). **The oracle is a model of the rules** (`slide`, `move`, ~30 lines of Python): after every key the printed board must be the model's board plus exactly one new tile (2 or 4), and the score must grow by the merged values; the win message must appear once, "Game Over" only on a dead board, and all rows must have the same width. The model never disagreed with a move or a score: the merge logic is right, and the bugs were in what the player sees.
+Each game starts from a random board of **1×1 to 16×16** (`MainCLI -Dsize=N`) or a 4×4 grammar board and gets 50–2000 keys (moves, uppercase, invalid keys, 40% without a final `q`). **The oracle is a model of the rules** (`slide`, `move`, ~30 lines of Python): after every key the printed board must be the model's board plus exactly one new tile (2 or 4), and the score must grow by the merged values; the win message must appear once, "Game Over" only on a dead board, and all rows must have the same width. The model never disagreed with a move or a score: the merge logic is right, and the bugs were in what the player sees.
+
+**Final run:** `python3 fuzzer.py --games 10000`: 10,000 games on boards of 1×1 to 16×16 in 11 minutes, 0 failures (`fuzz-results/summary.md`). An earlier 10-minute run on 4×4 boards only played 20,112 games, also without failures. Each game starts a new JVM, which is what takes most of the time.
 
 ## Good and bad generated tests
 

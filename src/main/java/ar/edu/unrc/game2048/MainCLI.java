@@ -114,12 +114,13 @@ public class MainCLI {
 
     /**
      * Runs the game. An optional argument gives the initial board, e.g.
-     * "[0,0,0,0,4,2,0,0,0,0,0,0,2,2,2,2]"; without it the board is random.
+     * "[0,0,0,0,4,2,0,0,0,0,0,0,2,2,2,2]"; without it the board is random, of
+     * size 4 or -Dsize=N (from 1 to Board.MAX_SIZE).
      */
     public static void main(String[] args) {
         Board board;
         try {
-            board = args.length > 0 ? Board.fromString(args[0]) : new Board(Board.DEFAULT_SIZE, seed());
+            board = args.length > 0 ? Board.fromString(args[0]) : new Board(Integer.getInteger("size", Board.DEFAULT_SIZE), seed());
         } catch (IllegalArgumentException e) {
             System.err.println("Invalid board: " + e.getMessage());
             System.exit(2);

@@ -1,2 +1,2 @@
-20112 games in 10 minutes (seed 42): 20112 passed, 0 failed
+10000 games in 11.0 minutes (seed 42): 10000 passed, 0 failed
 

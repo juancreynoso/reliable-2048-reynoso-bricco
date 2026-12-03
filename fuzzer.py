@@ -10,10 +10,12 @@ grow by the merged values, the win message must appear once, "Game Over" only on
 a dead board, and every row of the printed board must have the same width.
 
     python3 fuzzer.py --minutes 10 [--workers 4] [--seed 42]
+    python3 fuzzer.py --games 10000          (stop after that many games instead)
 
-Each game starts from a random board (-Dseed) or from a board of the grammar of
-Assignment 5, and gets 50 to 2000 keys: moves, some invalid keys, and 40% of the
-time no final "q" (as if the player closed the input).
+Each game starts from a random board of any size from 1x1 to 16x16 (-Dsize,
+-Dseed) or from a 4x4 board of the grammar of Assignment 5, and gets 50 to 2000
+keys: moves, some invalid keys, and 40% of the time no final "q" (as if the
+player closed the input).
 """
 
 import argparse
@@ -33,14 +35,19 @@ QUIT = 'q'
 INVALID_KEYS = ["x", "1", "", " ", "ww", "up", "?", "ä", "\t"]
 
 # ---------------------------------------------------------------- the model
-# Cells are numbered 0..15 row by row. Each list is one row or column, starting
-# at the edge the tiles move towards.
-LINES = {
-    "A": [[4 * r + c for c in range(4)] for r in range(4)],            # left
-    "D": [[4 * r + c for c in reversed(range(4))] for r in range(4)],  # right
-    "W": [[4 * r + c for r in range(4)] for c in range(4)],            # up
-    "S": [[4 * r + c for r in reversed(range(4))] for c in range(4)],  # down
-}
+MOVE_KEYS = "ADWS"   # left, right, up, down
+
+
+def lines(n, key):
+    """The rows or columns of an n x n board (cells numbered 0..n*n-1 row by row),
+    each one starting at the edge the tiles move towards."""
+    if key == "A":
+        return [[n * r + c for c in range(n)] for r in range(n)]
+    if key == "D":
+        return [[n * r + c for c in reversed(range(n))] for r in range(n)]
+    if key == "W":
+        return [[n * r + c for r in range(n)] for c in range(n)]
+    return [[n * r + c for r in reversed(range(n))] for c in range(n)]   # S
 
 
 def slide(values):
@@ -59,8 +66,9 @@ def slide(values):
 
 def move(board, key):
     """The board after a move (before the new random tile) and the points won."""
+    n = int(len(board) ** 0.5)
     new, gained = list(board), 0
-    for line in LINES[key]:
+    for line in lines(n, key):
         values, points = slide([board[i] for i in line])
         for i, v in zip(line, values):
             new[i] = v
@@ -69,7 +77,7 @@ def move(board, key):
 
 
 def is_dead(board):
-    return all(move(board, key)[0] == board for key in LINES)
+    return all(move(board, key)[0] == board for key in MOVE_KEYS)
 
 
 def parse_board(board):
@@ -90,7 +98,7 @@ def turns(stdout):
     return result
 
 
-def check(board, keys, out, err, code):
+def check(board, keys, out, err, code, size=4):
     """Return why the game is wrong, or None if it follows the rules."""
     if code != 0 or err:
         return "crash: " + (err.strip().splitlines() or ["exit %d" % code])[0]
@@ -99,6 +107,8 @@ def check(board, keys, out, err, code):
         return "no board printed"
     if board and (t[0][0], t[0][1]) != (0, parse_board(board)):
         return "the first board is not the input board"
+    if len(t[0][1]) != size * size:
+        return "the board is not %dx%d" % (size, size)
     for _, _, grid, _ in t:
         if len(set(map(len, grid))) > 1:
             return "the rows of the printed board have different widths"
@@ -107,12 +117,12 @@ def check(board, keys, out, err, code):
     for i, key in enumerate(keys[:len(t) - 1]):
         (s0, b0, _, _), (s1, b1, _, _) = t[i], t[i + 1]
         key = key.strip().upper()
-        expected, gained = move(b0, key) if key in LINES else (b0, 0)
+        expected, gained = move(b0, key) if key in tuple(MOVE_KEYS) else (b0, 0)
         if expected == b0:
             if (s1, b1) != (s0, b0):
                 return "the board changed on a key that moves nothing (%r)" % key
             continue
-        changed = [j for j in range(16) if expected[j] != b1[j]]
+        changed = [j for j in range(len(b1)) if expected[j] != b1[j]]
         if len(changed) != 1 or expected[changed[0]] != 0 or b1[changed[0]] not in (2, 4):
             return "wrong board after %s" % key
         if s1 != s0 + gained:
@@ -138,18 +148,18 @@ class Runner:
 
 
 class CLIRunner(Runner):
-    """Runs MainCLI (with -ea) on one game: inp = (seed, initial board or None, keys)."""
+    """Runs MainCLI (with -ea) on one game: inp = (seed, size, initial board or None, keys)."""
 
     def run(self, inp):
-        seed, board, keys = inp
-        command = ["java", "-ea", "-Dseed=%d" % seed, "-cp", "target/classes",
+        seed, size, board, keys = inp
+        command = ["java", "-ea", "-Dseed=%d" % seed, "-Dsize=%d" % size, "-cp", "target/classes",
                    "ar.edu.unrc.game2048.MainCLI"] + ([board] if board else [])
         try:
             result = subprocess.run(command, input="\n".join(keys) + "\n",
                                     capture_output=True, text=True, timeout=60)
         except subprocess.TimeoutExpired:
             return UNRESOLVED, "timeout"
-        reason = check(board, keys, result.stdout, result.stderr, result.returncode)
+        reason = check(board, keys, result.stdout, result.stderr, result.returncode, size)
         return (FAIL, reason) if reason else (PASS, None)
 
 
@@ -175,12 +185,15 @@ class RandomFuzzer(Fuzzer):
 
 
 class GameFuzzer(Fuzzer):
-    """A whole game: (seed, initial board or None, keys). Keys are mostly moves,
-    sometimes uppercase or invalid, and 40% of the games do not end with q."""
+    """A whole game: (seed, size, initial board or None, keys). Half the games start
+    from a 4x4 grammar board, the other half from a random board of 1x1 to 16x16.
+    Keys are mostly moves, sometimes uppercase or invalid, and 40% of the games do
+    not end with q."""
 
     def fuzz(self):
         from boardFuzzer import random_board   # imported here: boardFuzzer imports this file
         board = random_board() if random.random() < 0.5 else None
+        size = 4 if board else random.randint(1, 16)
         keys = []
         for _ in range(random.randint(50, 2000)):
             key = random.choice(KEYS)
@@ -188,13 +201,14 @@ class GameFuzzer(Fuzzer):
             keys.append(key if r < 0.8 else key.upper() if r < 0.9 else random.choice(INVALID_KEYS))
         if random.random() < 0.6:
             keys.append(QUIT)
-        return random.randrange(2 ** 31), board, keys
+        return random.randrange(2 ** 31), size, board, keys
 
 
 # ---------------------------------------------------------------- main
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--minutes", type=float, default=10)
+    parser.add_argument("--games", type=int, help="stop after this many games instead of after --minutes")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--out", default="fuzz-results")
@@ -204,11 +218,13 @@ def main():
     fuzzer, runner = GameFuzzer(), CLIRunner()
 
     games, failures, examples = 0, Counter(), []
-    end = time.time() + 60 * args.minutes
+    start = time.time()
+    end = float("inf") if args.games else start + 60 * args.minutes
     with ThreadPoolExecutor(args.workers) as pool:
-        while time.time() < end:
-            batch = [fuzzer.fuzz() for _ in range(4 * args.workers)]
-            for (seed, board, keys), (outcome, reason) in zip(batch, pool.map(runner.run, batch)):
+        while time.time() < end and (not args.games or games < args.games):
+            size = 4 * args.workers if not args.games else min(4 * args.workers, args.games - games)
+            batch = [fuzzer.fuzz() for _ in range(size)]
+            for (seed, size, board, keys), (outcome, reason) in zip(batch, pool.map(runner.run, batch)):
                 games += 1
                 if outcome != PASS:
                     failures[reason] += 1
@@ -216,13 +232,13 @@ def main():
                         path = os.path.join(args.out, "failure-%d.input" % (len(examples) + 1))
                         with open(path, "w") as f:
                             f.write("\n".join(keys) + "\n")
-                        examples.append("- **%s**: `java -ea -Dseed=%d -cp target/classes "
+                        examples.append("- **%s**: `java -ea -Dseed=%d -Dsize=%d -cp target/classes "
                                         "ar.edu.unrc.game2048.MainCLI %s < %s`\n"
-                                        % (reason, seed, '"%s"' % board if board else "", path))
+                                        % (reason, seed, size, '"%s"' % board if board else "", path))
 
     failed = sum(failures.values())
-    summary = "%d games in %g minutes (seed %d): %d passed, %d failed\n\n" % (
-        games, args.minutes, args.seed, games - failed, failed)
+    summary = "%d games in %.1f minutes (seed %d): %d passed, %d failed\n\n" % (
+        games, (time.time() - start) / 60, args.seed, games - failed, failed)
     summary += "".join("- %d x %s\n" % (n, r) for r, n in failures.most_common())
     summary += "".join(examples)
     with open(os.path.join(args.out, "summary.md"), "w") as f:

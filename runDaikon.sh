@@ -4,7 +4,7 @@
 # Each source alone is biased (few sizes, odd boards, always 4x4...); together
 # they falsify each other's spurious invariants. Output: daikon-output-all.txt
 #
-#   ./runDaikon.sh [games]      (default 1000 fuzzed games, about 14 minutes)
+#   ./runDaikon.sh [games]      (default 1000 fuzzed games, about 30 minutes)
 #
 # daikon.jar needs Java 11+ on the PATH; the project itself is built with JDK 8.
 set -e
